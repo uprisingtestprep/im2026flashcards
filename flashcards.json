@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "chapter": 1,
+    "front": "What are the four components of a complete clinical diagnosis?",
+    "back": "Anatomic diagnosis (where), etiologic diagnosis (why), pathophysiologic diagnosis (how), and functional diagnosis (impact on patient)."
+  },
+  {
+    "id": 2,
+    "chapter": 1,
+    "front": "What is Bayesian reasoning in clinical medicine?",
+    "back": "Updating the probability of disease (posterior probability) based on pre-test probability and diagnostic test results (likelihood ratios). Post-test odds = pre-test odds × likelihood ratio."
+  },
+  {
+    "id": 3,
+    "chapter": 1,
+    "front": "What is the sensitivity of a test?",
+    "back": "True positive rate — the proportion of patients WITH disease who test positive. A highly sensitive test rules OUT disease when negative (SnNout)."
+  },
+  {
+    "id": 4,
+    "chapter": 1,
+    "front": "What is the specificity of a test?",
+    "back": "True negative rate — the proportion of patients WITHOUT disease who test negative. A highly specific test rules IN disease when positive (SpPin)."
+  },
+  {
+    "id": 5,
+    "chapter": 1,
+    "front": "What is the positive predictive value (PPV)?",
+    "back": "Probability that a patient with a positive test actually has the disease. PPV increases when disease prevalence (pre-test probability) is higher."
+  },
+  {
+    "id": 6,
+    "chapter": 1,
+    "front": "Define anchoring bias in clinical reasoning.",
+    "back": "Cognitive error of fixating on an early diagnosis and failing to update it with new contradicting information."
+  },
+  {
+    "id": 7,
+    "chapter": 1,
+    "front": "What is premature closure in diagnostic reasoning?",
+    "back": "Accepting the first plausible diagnosis without considering alternatives — the most common cause of diagnostic error."
+  },
+  {
+    "id": 8,
+    "chapter": 1,
+    "front": "What does a likelihood ratio (LR) >10 indicate?",
+    "back": "A large, conclusive shift in probability toward disease — a positive test with LR >10 significantly increases post-test probability."
+  },
+  {
+    "id": 9,
+    "chapter": 1,
+    "front": "What is illness script theory?",
+    "back": "Mental framework clinicians use to recognize disease patterns: epidemiology, pathophysiology, and clinical features of each disease stored as 'scripts' that are matched to the patient's presentation."
+  },
+  {
+    "id": 10,
+    "chapter": 1,
+    "front": "What is the number needed to treat (NNT)?",
+    "back": "1 / Absolute Risk Reduction. Represents how many patients need to be treated to prevent one adverse outcome. Lower NNT = more effective treatment."
+  },
+  {
+    "id": 11,
+    "chapter": 1,
+    "front": "What is the difference between Type 1 and Type 2 thinking in medicine?",
+    "back": "Type 1 = fast, intuitive, pattern-recognition (heuristic). Type 2 = slow, deliberate, analytical reasoning. Diagnostic errors often occur from unchecked Type 1 thinking."
+  },
+  {
+    "id": 12,
+    "chapter": 1,
+    "front": "What does an absolute risk reduction (ARR) of 2% mean clinically?",
+    "back": "Treatment reduces the event rate by 2 percentage points absolutely. NNT = 1/0.02 = 50 patients must be treated to prevent one event."
+  },
+  {
+    "id": 13,
+    "chapter": 1,
+    "front": "What is the SOAP note format?",
+    "back": "Subjective (patient history/complaints), Objective (exam findings, vitals, labs), Assessment (diagnosis/differential), Plan (management steps)."
+  },
+  {
+    "id": 14,
+    "chapter": 1,
+    "front": "What distinguishes a disease from a syndrome?",
+    "back": "Disease has a known specific etiology and pathophysiology; syndrome is a cluster of signs and symptoms without a single defined cause (e.g., metabolic syndrome, nephrotic syndrome)."
+  },
+  {
+    "id": 15,
+    "chapter": 1,
+    "front": "What is evidence-based medicine (EBM)?",
+    "back": "Integration of the best available research evidence with clinical expertise and patient values/preferences to make clinical decisions."
+  },
+  {
+    "id": 16,
+    "chapter": 2,
+    "front": "What are the four heart valves and their locations?",
+    "back": "Tricuspid (right AV), Mitral (left AV), Pulmonic (RV outflow), Aortic (LV outflow). 'Try My Peanut Avocado' — tricuspid, mitral, pulmonary, aortic."
+  },
+  {
+    "id": 17,
+    "chapter": 2,
+    "front": "What is cardiac output and how is it calculated?",
+    "back": "CO = Heart Rate × Stroke Volume. Normal: 4–8 L/min. Cardiac index = CO/BSA; normal 2.5–4.0 L/min/m²."
+  },
+  {
+    "id": 18,
+    "chapter": 2,
+    "front": "What is the Frank-Starling mechanism?",
+    "back": "Increased preload (ventricular end-diastolic volume) stretches myocardial fibers, increasing force of contraction and stroke volume — up to a limit."
+  },
+  {
+    "id": 19,
+    "chapter": 2,
+    "front": "What is preload vs. afterload?",
+    "back": "Preload = ventricular filling pressure (EDV); determined by venous return. Afterload = resistance the ventricle must overcome to eject blood; mainly systemic vascular resistance."
+  },
+  {
+    "id": 20,
+    "chapter": 2,
+    "front": "What is ejection fraction (EF) and its normal range?",
+    "back": "EF = Stroke Volume / EDV × 100%. Normal ≥55%. EF <40% = reduced EF (HFrEF); EF 41–49% = mildly reduced; EF ≥50% = preserved."
+  },
+  {
+    "id": 21,
+    "chapter": 2,
+    "front": "What is the coronary artery that supplies the SA node?",
+    "back": "Right coronary artery (RCA) in ~60% of patients. The SA node artery branches from the RCA in most individuals."
+  },
+  {
+    "id": 22,
+    "chapter": 2,
+    "front": "What is the blood supply to the left ventricle?",
+    "back": "Left anterior descending (LAD) supplies anterior wall and septum; left circumflex (LCx) supplies lateral/posterior wall; RCA supplies inferior wall in right-dominant circulation."
+  },
+  {
+    "id": 23,
+    "chapter": 2,
+    "front": "What ion is responsible for the plateau phase (phase 2) of the cardiac action potential?",
+    "back": "Calcium influx via L-type Ca²⁺ channels. This plateau maintains prolonged depolarization, preventing tetanic contraction."
+  },
+  {
+    "id": 24,
+    "chapter": 2,
+    "front": "What is the normal PR interval and what does prolongation indicate?",
+    "back": "Normal: 120–200 ms. Prolonged >200 ms = first-degree AV block (delayed AV nodal conduction)."
+  },
+  {
+    "id": 25,
+    "chapter": 2,
+    "front": "What does the QT interval represent and what prolongs it?",
+    "back": "QT = ventricular depolarization + repolarization. Prolonged by: hypokalemia, hypomagnesemia, drugs (antiarrhythmics, antipsychotics, antibiotics), congenital LQTS. Risk: torsades de pointes."
+  },
+  {
+    "id": 26,
+    "chapter": 2,
+    "front": "What is the normal pulmonary capillary wedge pressure (PCWP)?",
+    "back": "Normal 6–12 mmHg. Elevated PCWP (>18 mmHg) indicates left heart failure/elevated left atrial pressure. Measured via Swan-Ganz catheter."
+  },
+  {
+    "id": 27,
+    "chapter": 2,
+    "front": "What is Laplace's law applied to the heart?",
+    "back": "Wall tension = (Pressure × Radius) / (2 × Wall thickness). Explains why dilated hearts require more energy to generate pressure, and why hypertrophy reduces wall stress."
+  },
+  {
+    "id": 28,
+    "chapter": 2,
+    "front": "What are the phases of the cardiac cycle in order?",
+    "back": "1) Isovolumetric contraction → 2) Rapid ejection → 3) Reduced ejection → 4) Isovolumetric relaxation → 5) Rapid filling → 6) Slow filling → 7) Atrial systole."
+  },
+  {
+    "id": 29,
+    "chapter": 2,
+    "front": "What is the baroreceptor reflex?",
+    "back": "High-pressure baroreceptors in carotid sinus and aortic arch sense BP changes → signal NTS in medulla → decrease sympathetic/increase parasympathetic tone to reduce BP."
+  },
+  {
+    "id": 30,
+    "chapter": 2,
+    "front": "What is the difference between systolic and diastolic dysfunction?",
+    "back": "Systolic: impaired contractility, reduced EF (<40%). Diastolic: impaired relaxation/filling, preserved EF (≥50%), elevated filling pressures."
+  },
+  {
+    "id": 31,
+    "chapter": 3,
+    "front": "What is the 2017 ACC/AHA definition of hypertension?",
+    "back": "BP ≥130/80 mmHg (Stage 1: 130–139/80–89; Stage 2: ≥140/90). Prior threshold was 140/90."
+  },
+  {
+    "id": 32,
+    "chapter": 3,
+    "front": "What is the most common cause of secondary hypertension?",
+    "back": "Primary hyperaldosteronism (Conn syndrome) — accounts for ~10% of resistant hypertension. Screen with aldosterone-to-renin ratio (ARR)."
+  },
+  {
+    "id": 33,
+    "chapter": 3,
+    "front": "What is a hypertensive emergency and its BP threshold?",
+    "back": "BP >180/120 mmHg with acute end-organ damage (encephalopathy, AKI, MI, aortic dissection, eclampsia). IV treatment required; reduce MAP by no more than 25% in first hour."
+  },
+  {
+    "id": 34,
+    "chapter": 3,
+    "front": "What is the first-line drug for hypertension in CKD with proteinuria?",
+    "back": "ACE inhibitor or ARB — reduces intraglomerular pressure and proteinuria; slows CKD progression regardless of BP effect."
+  },
+  {
+    "id": 35,
+    "chapter": 3,
+    "front": "What antihypertensive class is preferred in Black patients without CKD?",
+    "back": "Thiazide diuretics or calcium channel blockers — ACE inhibitors are less effective as monotherapy due to lower renin activity in this population."
+  },
+  {
+    "id": 36,
+    "chapter": 3,
+    "front": "What is the mechanism of action of ACE inhibitors?",
+    "back": "Block conversion of angiotensin I → II, reducing vasoconstriction and aldosterone release. Also prevent bradykinin degradation (causes cough in ~10%)."
+  },
+  {
+    "id": 37,
+    "chapter": 3,
+    "front": "What is renovascular hypertension and its classic presentation?",
+    "back": "Hypertension due to renal artery stenosis (atherosclerotic or FMD). Classic: flash pulmonary edema, refractory HTN, elevation in creatinine after starting ACE inhibitor."
+  },
+  {
+    "id": 38,
+    "chapter": 3,
+    "front": "What is the RAAS and which drugs target it?",
+    "back": "Renin-Angiotensin-Aldosterone System: ACE inhibitors, ARBs (block AT1 receptor), direct renin inhibitors (aliskiren), mineralocorticoid antagonists (spironolactone)."
+  },
+  {
+    "id": 39,
+    "chapter": 3,
+    "front": "What is the most dangerous complication of untreated severe hypertension?",
+    "back": "Hypertensive encephalopathy and hemorrhagic stroke — from breakthrough of cerebral autoregulation. Also: aortic dissection, acute MI, acute kidney injury."
+  },
+  {
+    "id": 40,
+    "chapter": 3,
+    "front": "What is white coat hypertension vs. masked hypertension?",
+    "back": "White coat: elevated in office, normal at home (ambulatory BP). Masked: normal in office, elevated at home — higher cardiovascular risk than white coat."
+  },
+  {
+    "id": 41,
+    "chapter": 3,
+    "front": "What are the target-organ signs of chronic hypertension?",
+    "back": "Eyes: AV nicking, papilledema. Heart: LVH (S4 gallop, ECG voltage criteria). Kidneys: CKD, proteinuria. Brain: lacunar infarcts, white matter changes."
+  },
+  {
+    "id": 42,
+    "chapter": 3,
+    "front": "What is resistant hypertension?",
+    "back": "BP above goal despite optimal doses of 3 antihypertensive agents of different classes, including a diuretic. Evaluate for secondary causes before adding a 4th agent."
+  },
+  {
+    "id": 43,
+    "chapter": 3,
+    "front": "What is the mechanism of thiazide diuretics?",
+    "back": "Inhibit NaCl cotransporter (NCC) in distal convoluted tubule → reduced sodium reabsorption → decreased plasma volume. Also cause direct vasodilation chronically."
+  },
+  {
+    "id": 44,
+    "chapter": 3,
+    "front": "What is pseudohypertension?",
+    "back": "Falsely elevated BP reading due to calcified, non-compressible brachial artery (Osler maneuver positive). Common in elderly. Suspect when BP is high but no end-organ damage."
+  },
+  {
+    "id": 45,
+    "chapter": 3,
+    "front": "What is pheochromocytoma and how does it present?",
+    "back": "Adrenal medullary tumor secreting catecholamines. Classic triad: episodic headache, sweating, palpitations + hypertension. Diagnose with 24h urinary metanephrines or plasma fractionated metanephrines."
+  },
+  {
+    "id": 46,
+    "chapter": 4,
+    "front": "What differentiates STEMI from NSTEMI?",
+    "back": "STEMI: ST elevation ≥1mm in ≥2 contiguous leads or new LBBB + elevated troponin. NSTEMI: elevated troponin without persistent ST elevation. Both have myocardial necrosis."
+  },
+  {
+    "id": 47,
+    "chapter": 4,
+    "front": "What is the first-line reperfusion strategy for STEMI?",
+    "back": "Primary PCI within 90 minutes of first medical contact (door-to-balloon ≤90 min). Fibrinolysis if PCI unavailable within 120 minutes."
+  },
+  {
+    "id": 48,
+    "chapter": 4,
+    "front": "What ECG changes occur in an inferior STEMI?",
+    "back": "ST elevation in leads II, III, aVF (RCA territory). Reciprocal ST depression in I and aVL. Always check right-sided leads (V3R, V4R) for RV infarct."
+  },
+  {
+    "id": 49,
+    "chapter": 4,
+    "front": "What are the four components of dual antiplatelet therapy (DAPT) after ACS?",
+    "back": "Aspirin 81 mg indefinitely + P2Y12 inhibitor (ticagrelor 90 mg BID or prasugrel 10 mg daily preferred over clopidogrel) for ≥12 months after ACS."
+  },
+  {
+    "id": 50,
+    "chapter": 4,
+    "front": "What is Dressler syndrome?",
+    "back": "Pericarditis occurring 2–10 weeks after MI — autoimmune reaction to myocardial antigens. Presents with pleuritic chest pain, fever, pericardial friction rub, elevated ESR."
+  },
+  {
+    "id": 51,
+    "chapter": 4,
+    "front": "What is the role of troponin in ACS diagnosis?",
+    "back": "High-sensitivity troponin (hsTnI/hsTnT) peaks within 12–24 hours. Serial measurements at 0 and 3 hours (or 0 and 1 hour) can rule out or rule in NSTEMI rapidly."
+  },
+  {
+    "id": 52,
+    "chapter": 4,
+    "front": "What mechanical complication causes a new harsh systolic murmur after MI?",
+    "back": "Ventricular septal rupture (VSR) or papillary muscle rupture. VSR: holosystolic murmur + step-up in O2 saturation in RV. Papillary rupture: severe mitral regurgitation."
+  },
+  {
+    "id": 53,
+    "chapter": 4,
+    "front": "What is Killip classification in AMI?",
+    "back": "Killip I: no CHF. II: rales <50% of lung fields or S3. III: pulmonary edema. IV: cardiogenic shock. Higher class = worse mortality."
+  },
+  {
+    "id": 54,
+    "chapter": 4,
+    "front": "What is the TIMI risk score used for?",
+    "back": "Risk stratification in NSTEMI/UA: 7 variables (age ≥65, ≥3 CAD risk factors, prior stenosis ≥50%, ST deviation, ≥2 anginal events in 24h, aspirin use in prior 7 days, elevated cardiac markers). Score 0–7; ≥3 = high risk."
+  },
+  {
+    "id": 55,
+    "chapter": 4,
+    "front": "What is stable angina and how is it managed?",
+    "back": "Chest pain with exertion, relieved by rest or nitroglycerin, caused by fixed atherosclerotic plaque. Management: sublingual NTG, beta-blockers (first-line), CCBs, ranolazine. Statins + aspirin for all."
+  },
+  {
+    "id": 56,
+    "chapter": 4,
+    "front": "What is Prinzmetal (variant) angina?",
+    "back": "Coronary vasospasm causing ST elevation at rest, often in young women, smokers. Not precipitated by exertion. Treat with CCBs and nitrates. Avoid beta-blockers."
+  },
+  {
+    "id": 57,
+    "chapter": 4,
+    "front": "What LDL target is recommended after ACS?",
+    "back": "LDL <70 mg/dL (ESC guideline: <55 mg/dL for very high-risk). Use high-intensity statin (atorvastatin 40–80 mg or rosuvastatin 20–40 mg). Add ezetimibe or PCSK9 inhibitor if needed."
+  },
+  {
+    "id": 58,
+    "chapter": 4,
+    "front": "What is the mechanism of clopidogrel?",
+    "back": "Irreversible inhibitor of P2Y12 ADP receptor on platelets — prevents platelet aggregation. Pro-drug requiring CYP2C19 activation (reduced effect in poor metabolizers)."
+  },
+  {
+    "id": 59,
+    "chapter": 4,
+    "front": "When is coronary artery bypass grafting (CABG) preferred over PCI?",
+    "back": "Left main stenosis ≥50%, three-vessel CAD with reduced EF, or two-vessel CAD with proximal LAD involvement, especially with diabetes (FREEDOM trial)."
+  },
+  {
+    "id": 60,
+    "chapter": 4,
+    "front": "What is no-reflow phenomenon?",
+    "back": "Failure to restore microvascular flow despite successful epicardial artery opening during PCI — due to distal embolization and microvascular spasm. Managed with intracoronary adenosine or verapamil."
+  },
+  {
+    "id": 61,
+    "chapter": 5,
+    "front": "What are the four pillars of HFrEF therapy?",
+    "back": "1) ACE-I/ARB/ARNI (sacubitril-valsartan), 2) Beta-blocker (carvedilol, metoprolol succinate, bisoprolol), 3) MRA (spironolactone/eplerenone), 4) SGLT2 inhibitor (dapagliflozin/empagliflozin)."
+  },
+  {
+    "id": 62,
+    "chapter": 5,
+    "front": "What is the PARADIGM-HF trial?",
+    "back": "Sacubitril-valsartan (ARNI) vs. enalapril in HFrEF. ARNI reduced CV death and HF hospitalization by 20% relative risk. Now preferred over ACE-I in stable HFrEF."
+  },
+  {
+    "id": 63,
+    "chapter": 5,
+    "front": "What is the mechanism of sacubitril in HF?",
+    "back": "Sacubitril inhibits neprilysin (neutral endopeptidase), preventing breakdown of natriuretic peptides (BNP, ANP) → vasodilation, natriuresis, reduced cardiac remodeling."
+  },
+  {
+    "id": 64,
+    "chapter": 5,
+    "front": "What are the New York Heart Association (NYHA) functional classes?",
+    "back": "I: No symptoms with ordinary activity. II: Symptoms with moderate activity. III: Symptoms with minimal activity. IV: Symptoms at rest."
+  },
+  {
+    "id": 65,
+    "chapter": 5,
+    "front": "What is BNP and NT-proBNP used for in HF?",
+    "back": "Biomarkers of ventricular wall stress. BNP >100 pg/mL or NT-proBNP >300 pg/mL support HF diagnosis. NT-proBNP >900 pg/mL (age-stratified) supports acute HF."
+  },
+  {
+    "id": 66,
+    "chapter": 5,
+    "front": "Why are beta-blockers started cautiously in acute decompensated HF?",
+    "back": "In acute decompensation, the heart depends on sympathetic drive for cardiac output. Beta-blockers reduce inotropy and can worsen hemodynamics. Start low and titrate only when patient is euvolemic."
+  },
+  {
+    "id": 67,
+    "chapter": 5,
+    "front": "What is the mechanism of loop diuretics in HF?",
+    "back": "Furosemide/bumetanide/torsemide inhibit NKCC2 in the thick ascending limb of Henle → prevent sodium, potassium, chloride reabsorption → profound natriuresis and diuresis."
+  },
+  {
+    "id": 68,
+    "chapter": 5,
+    "front": "What is cardiac resynchronization therapy (CRT) and its indication?",
+    "back": "Biventricular pacemaker correcting dyssynchronous ventricular contraction. Indicated in HFrEF with LVEF ≤35%, NYHA II–IV, sinus rhythm, LBBB with QRS ≥150 ms."
+  },
+  {
+    "id": 69,
+    "chapter": 5,
+    "front": "What is the difference between HFrEF and HFpEF management?",
+    "back": "HFrEF: GDMT (ACE-I/ARNI, BB, MRA, SGLT2i) reduces mortality. HFpEF: SGLT2i (EMPEROR-Preserved) reduces hospitalization; diuretics for congestion; no mortality benefit proven for other agents."
+  },
+  {
+    "id": 70,
+    "chapter": 5,
+    "front": "What is cardiogenic shock and its hemodynamic profile?",
+    "back": "Inadequate CO despite adequate preload. Hemodynamics: CO <2.2 L/min/m², SBP <90 mmHg, PCWP >15 mmHg. Treat: inotropes (dobutamine, milrinone), consider IABP/Impella."
+  },
+  {
+    "id": 71,
+    "chapter": 5,
+    "front": "What is the S3 gallop and its significance in HF?",
+    "back": "Third heart sound heard in early diastole (after S2) — due to rapid ventricular filling in a compliant but volume-overloaded ventricle. Highly specific for elevated filling pressures and HF."
+  },
+  {
+    "id": 72,
+    "chapter": 5,
+    "front": "What is an ICD indication in HF?",
+    "back": "Primary prevention: LVEF ≤35%, NYHA II–III, on GDMT ≥3 months, life expectancy >1 year. Secondary prevention: prior sustained VT/VF or aborted SCA."
+  },
+  {
+    "id": 73,
+    "chapter": 5,
+    "front": "What is tolvaptan and when is it used in HF?",
+    "back": "Vasopressin V2 receptor antagonist (vaptans) — aquaresis without affecting Na. Used for hyponatremia in HF (Na <125 mEq/L) when fluid restriction insufficient. Short-term use only; hepatotoxicity risk."
+  },
+  {
+    "id": 74,
+    "chapter": 5,
+    "front": "What is the role of hydralazine-isosorbide dinitrate in HF?",
+    "back": "Alternative to ACE-I/ARB in patients intolerant to both (e.g., angioedema + ACE-I cough). Particularly beneficial in Black patients with HFrEF (A-HeFT trial showed mortality benefit)."
+  },
+  {
+    "id": 75,
+    "chapter": 5,
+    "front": "What is high-output heart failure?",
+    "back": "HF with elevated CO (>8 L/min) due to systemic vasodilation with compensatory increased CO. Causes: anemia, AV fistula, thiamine deficiency (wet beriberi), hyperthyroidism, Paget's disease."
+  },
+  {
+    "id": 76,
+    "chapter": 6,
+    "front": "What is the mechanism of atrial fibrillation?",
+    "back": "Multiple re-entrant wavelets in the atria, with disorganized depolarization from pulmonary vein foci. Results in irregularly irregular rhythm, absent P waves, fibrillatory baseline."
+  },
+  {
+    "id": 77,
+    "chapter": 6,
+    "front": "What is the CHA₂DS₂-VASc score used for in AF?",
+    "back": "Stroke risk stratification. Score ≥2 (men) or ≥3 (women) → anticoagulate. Score: CHF, HTN, Age ≥75 (×2), DM, Stroke/TIA (×2), Vascular disease, Age 65–74, Sex female."
+  },
+  {
+    "id": 78,
+    "chapter": 6,
+    "front": "What is the preferred anticoagulant for non-valvular AF?",
+    "back": "Direct oral anticoagulants (DOACs): apixaban, rivaroxaban, dabigatran, or edoxaban — preferred over warfarin for non-valvular AF (less ICH, no INR monitoring)."
+  },
+  {
+    "id": 79,
+    "chapter": 6,
+    "front": "What is Wolff-Parkinson-White (WPW) syndrome?",
+    "back": "Accessory pathway (Bundle of Kent) pre-excites the ventricle. ECG: short PR (<120 ms), delta wave, wide QRS. Risk: AF with rapid conduction to ventricle → VF. Avoid AV nodal blockers."
+  },
+  {
+    "id": 80,
+    "chapter": 6,
+    "front": "What is the treatment for hemodynamically unstable ventricular tachycardia?",
+    "back": "Immediate synchronized DC cardioversion (100–200J biphasic). For stable monomorphic VT: IV amiodarone or procainamide."
+  },
+  {
+    "id": 81,
+    "chapter": 6,
+    "front": "What causes torsades de pointes?",
+    "back": "Prolonged QTc (>500 ms) leading to polymorphic VT. Triggered by long-short RR intervals. Causes: hypokalemia, hypomagnesemia, Class IA/III antiarrhythmics, macrolides, antipsychotics, congenital LQTS."
+  },
+  {
+    "id": 82,
+    "chapter": 6,
+    "front": "What is the treatment for torsades de pointes?",
+    "back": "IV magnesium sulfate 2g (even with normal Mg level). Correct K to 4–4.5 mEq/L. Isoproterenol or overdrive pacing to shorten QT by increasing heart rate."
+  },
+  {
+    "id": 83,
+    "chapter": 6,
+    "front": "What is the difference between 2nd degree Mobitz I and Mobitz II?",
+    "back": "Mobitz I (Wenckebach): progressive PR prolongation → dropped beat; benign, at AV node. Mobitz II: fixed PR, sudden dropped beat; infranodal, higher risk → can progress to complete heart block."
+  },
+  {
+    "id": 84,
+    "chapter": 6,
+    "front": "What is the pacemaker indication for complete (3rd degree) heart block?",
+    "back": "Permanent pacemaker indicated regardless of symptoms. Complete AV dissociation: atria and ventricles beat independently. Can cause Stokes-Adams attacks (syncope)."
+  },
+  {
+    "id": 85,
+    "chapter": 6,
+    "front": "What is amiodarone's mechanism and major toxicities?",
+    "back": "Class III antiarrhythmic: blocks K+ channels (prolonging action potential) + Na+/Ca²+/beta-blocking effects. Toxicities: pulmonary fibrosis, hepatotoxicity, thyroid dysfunction (hypo and hyper), corneal deposits, photosensitivity."
+  },
+  {
+    "id": 86,
+    "chapter": 6,
+    "front": "What is the narrow complex tachycardia most commonly seen in young patients?",
+    "back": "AVNRT (AV nodal reentrant tachycardia) — re-entry circuit within the AV node. Presents with abrupt palpitations, rate 150–250 bpm. Treatment: Valsalva, adenosine, beta-blockers. Ablation for recurrent cases."
+  },
+  {
+    "id": 87,
+    "chapter": 6,
+    "front": "What ECG finding suggests Brugada syndrome?",
+    "back": "Type 1 Brugada pattern: coved ST elevation ≥2mm followed by T-wave inversion in V1–V2 (spontaneously or after Na-channel blocker challenge). Risk of VF and SCD in structurally normal hearts."
+  },
+  {
+    "id": 88,
+    "chapter": 6,
+    "front": "What is the mechanism of adenosine in treating SVT?",
+    "back": "Activates A1 receptors → increases K+ conductance and inhibits Ca²+ channels in AV node → transient AV block, interrupting re-entrant circuits. Half-life 10 seconds."
+  },
+  {
+    "id": 89,
+    "chapter": 6,
+    "front": "What is sick sinus syndrome?",
+    "back": "Dysfunction of the SA node: bradycardia, sinus pauses, tachycardia-bradycardia syndrome. Causes: fibrosis, ischemia, infiltrative disease. Treatment: permanent pacemaker."
+  },
+  {
+    "id": 90,
+    "chapter": 6,
+    "front": "What is rate vs. rhythm control strategy in AF?",
+    "back": "Rate control (BB, CCB, digoxin): resting HR <80, no rhythm restoration. Rhythm control (cardioversion + antiarrhythmics): restores sinus rhythm. AFFIRM trial: no mortality difference; rhythm control preferred in symptomatic or younger patients."
+  },
+  {
+    "id": 91,
+    "chapter": 7,
+    "front": "What are the classic findings of aortic stenosis?",
+    "back": "Crescendo-decrescendo systolic murmur (loudest at right upper sternal border), radiates to carotids. Carotid pulsus parvus et tardus. Classic triad: angina, syncope, dyspnea on exertion (SAD)."
+  },
+  {
+    "id": 92,
+    "chapter": 7,
+    "front": "When is aortic valve replacement indicated in severe AS?",
+    "back": "Symptomatic severe AS (mean gradient >40 mmHg, AVA <1.0 cm²). Asymptomatic severe AS with LVEF <50%, undergoing other cardiac surgery, or very severe AS (AVA <0.6 cm²)."
+  },
+  {
+    "id": 93,
+    "chapter": 7,
+    "front": "What is TAVR and when is it preferred over SAVR?",
+    "back": "Transcatheter Aortic Valve Replacement — percutaneous valve implantation. Preferred for high or intermediate surgical risk. PARTNER and EVOLUT trials extended indication to low-risk patients."
+  },
+  {
+    "id": 94,
+    "chapter": 7,
+    "front": "What murmur is heard in mitral regurgitation?",
+    "back": "Holosystolic (pansystolic) murmur at apex, radiating to axilla. Heard best with patient in left lateral decubitus position. Acute severe MR may have soft or inaudible murmur."
+  },
+  {
+    "id": 95,
+    "chapter": 7,
+    "front": "What is the most common cause of mitral stenosis?",
+    "back": "Rheumatic heart disease — inflammatory injury leads to valve leaflet thickening, fusion of commissures, and subvalvular fibrosis. Classic presentation: dyspnea, hemoptysis, AF, opening snap + diastolic rumble."
+  },
+  {
+    "id": 96,
+    "chapter": 7,
+    "front": "What is the diastolic murmur of aortic regurgitation?",
+    "back": "High-pitched blowing diastolic murmur at left sternal border (LLSB), best heard with patient leaning forward and breath held in expiration. Soft S1, wide pulse pressure."
+  },
+  {
+    "id": 97,
+    "chapter": 7,
+    "front": "What are the peripheral signs of aortic regurgitation?",
+    "back": "Corrigan's (water-hammer) pulse, de Musset's sign (head bob), Quincke's pulse (nail bed pulsation), Duroziez sign (femoral bruit), Hill's sign (popliteal > brachial SBP >20 mmHg)."
+  },
+  {
+    "id": 98,
+    "chapter": 7,
+    "front": "What is the indication for surgery in chronic asymptomatic severe aortic regurgitation?",
+    "back": "LVEF <50%, LVESD >50mm, or LVEDD >65mm. Surgery before irreversible LV dysfunction — LV tolerates volume overload for years but eventually dilates and fails."
+  },
+  {
+    "id": 99,
+    "chapter": 7,
+    "front": "What is tricuspid regurgitation and its causes?",
+    "back": "TR is usually functional (secondary) due to RV dilation from pulmonary hypertension, LV failure, or mitral disease. Primary causes: endocarditis (IV drug use), rheumatic, carcinoid syndrome, Ebstein anomaly."
+  },
+  {
+    "id": 100,
+    "chapter": 7,
+    "front": "What is the balloon mitral valvuloplasty (BMV) indication?",
+    "back": "Symptomatic mitral stenosis (MVA <1.5 cm²) with favorable valve anatomy (Wilkins score ≤8), no significant MR, no left atrial thrombus. Procedure of choice in rheumatic MS in developing nations."
+  },
+  {
+    "id": 101,
+    "chapter": 7,
+    "front": "What causes mitral valve prolapse (MVP)?",
+    "back": "Myxomatous degeneration of mitral leaflets — excess tissue allows leaflet billowing into LA during systole. Usually benign but can cause MR, arrhythmias, rarely SCD. Hallmark: midsystolic click + late systolic murmur."
+  },
+  {
+    "id": 102,
+    "chapter": 7,
+    "front": "How does endocarditis prophylaxis apply to valvular disease?",
+    "back": "Recommended only for highest-risk procedures (dental with bleeding) in highest-risk lesions: prosthetic valves, prior IE, congenital cyanotic HD, cardiac transplant with valvulopathy. Use amoxicillin 2g PO 30–60 min before."
+  },
+  {
+    "id": 103,
+    "chapter": 7,
+    "front": "What is the Duke criteria used for?",
+    "back": "Diagnosis of infective endocarditis. Major: positive blood cultures, endocardial involvement (echo vegetation/new regurgitation). Minor: predisposing condition, fever, vascular/immunologic phenomena, microbiological."
+  },
+  {
+    "id": 104,
+    "chapter": 7,
+    "front": "What is the most common organism in native valve endocarditis?",
+    "back": "Streptococcus viridans (oral strep) — most common overall. Staphylococcus aureus — most common in IV drug users and healthcare-associated IE. S. aureus also most virulent (rapid destruction)."
+  },
+  {
+    "id": 105,
+    "chapter": 7,
+    "front": "What is the empiric antibiotic regimen for native valve endocarditis pending cultures?",
+    "back": "Vancomycin + gentamicin ± ceftriaxone. Once strep confirmed: penicillin G or ceftriaxone ± gentamicin. MSSA: nafcillin or oxacillin. MRSA: vancomycin or daptomycin."
+  },
+  {
+    "id": 106,
+    "chapter": 8,
+    "front": "What is the normal A-a gradient and what causes it to increase?",
+    "back": "Normal A-a gradient: [Age/4 + 4] mmHg (or <15 in young adults). Increased by V/Q mismatch, diffusion impairment, intracardiac shunts. Normal gradient with low PaO2 = hypoventilation (opioids, CNS depression)."
+  },
+  {
+    "id": 107,
+    "chapter": 8,
+    "front": "What is the oxygen-hemoglobin dissociation curve and what shifts it right?",
+    "back": "Right shift (decreased O2 affinity, O2 released more readily to tissues): increased temperature, CO2, 2,3-DPG, H+ (acidosis) — Bohr effect. Left shift: opposite conditions plus CO, methemoglobin, fetal Hb."
+  },
+  {
+    "id": 108,
+    "chapter": 8,
+    "front": "What is FEV1/FVC ratio and what does it distinguish?",
+    "back": "FEV1/FVC <0.70 = obstructive pattern (COPD, asthma). FEV1/FVC ≥0.70 with reduced TLC = restrictive pattern (ILD, neuromuscular). FEV1/FVC normal with reduced FVC alone = restriction or submaximal effort."
+  },
+  {
+    "id": 109,
+    "chapter": 8,
+    "front": "What is the anatomical dead space?",
+    "back": "Volume of conducting airways (trachea, bronchi, bronchioles) not participating in gas exchange. Normal ~150 mL. Physiologic dead space includes alveolar dead space (ventilated but not perfused alveoli)."
+  },
+  {
+    "id": 110,
+    "chapter": 8,
+    "front": "What is hypoxic pulmonary vasoconstriction (HPV)?",
+    "back": "Local reflex vasoconstriction of pulmonary arterioles in response to low alveolar O2 → diverts blood away from poorly ventilated lung regions, optimizing V/Q matching. Opposite of systemic response to hypoxia."
+  },
+  {
+    "id": 111,
+    "chapter": 8,
+    "front": "What is the diffusing capacity (DLCO) and what does low DLCO indicate?",
+    "back": "Measures lung's ability to transfer CO from alveoli to blood (surrogate for gas exchange surface area). Low DLCO: emphysema, ILD, pulmonary HTN, pulmonary embolism. Normal DLCO in asthma, chest wall disease."
+  },
+  {
+    "id": 112,
+    "chapter": 8,
+    "front": "What are the mechanisms of hypoxemia?",
+    "back": "1) V/Q mismatch (most common), 2) Hypoventilation, 3) Diffusion impairment, 4) Shunt (R→L), 5) Low FiO2 (altitude). Shunt: does NOT correct with supplemental O2 (unlike V/Q mismatch)."
+  },
+  {
+    "id": 113,
+    "chapter": 8,
+    "front": "What is the work of breathing and what increases it?",
+    "back": "Energy required to overcome elastic recoil (compliance) and airway resistance. Increased by low compliance (stiff lungs: ILD, ARDS), high resistance (obstructive disease), or high minute ventilation demands."
+  },
+  {
+    "id": 114,
+    "chapter": 8,
+    "front": "What is surfactant and what happens if it's deficient?",
+    "back": "Phospholipid (DPPC) produced by type II pneumocytes — reduces alveolar surface tension, preventing alveolar collapse. Deficiency: infant RDS (prematurity), ARDS in adults. Treated with exogenous surfactant in neonates."
+  },
+  {
+    "id": 115,
+    "chapter": 8,
+    "front": "What is the relationship between PaCO2 and alveolar ventilation?",
+    "back": "PaCO2 = (VCO2 × 0.863) / VA. PaCO2 is inversely proportional to alveolar ventilation. Doubling alveolar ventilation halves PaCO2. Hypoventilation → hypercapnia; hyperventilation → hypocapnia."
+  },
+  {
+    "id": 116,
+    "chapter": 8,
+    "front": "What are the 5 lobes of the lungs?",
+    "back": "Right lung (3 lobes): upper, middle, lower — separated by oblique and horizontal fissures. Left lung (2 lobes): upper (with lingula) and lower — separated by oblique fissure only."
+  },
+  {
+    "id": 117,
+    "chapter": 8,
+    "front": "What is functional residual capacity (FRC)?",
+    "back": "Volume of air remaining in lungs after normal passive expiration. = ERV + RV. Represents equilibrium between outward chest wall recoil and inward lung elastic recoil. Reduced in obesity, supine position."
+  },
+  {
+    "id": 118,
+    "chapter": 8,
+    "front": "What is the effect of PEEP on lung recruitment?",
+    "back": "Positive end-expiratory pressure prevents alveolar collapse at end-expiration, recruits atelectatic alveoli, improves FRC and oxygenation. Excessive PEEP → barotrauma and reduced venous return."
+  },
+  {
+    "id": 119,
+    "chapter": 8,
+    "front": "What is the normal ventilation-perfusion (V/Q) ratio?",
+    "back": "Overall V/Q ratio ≈ 0.8 (VA 4 L/min, CO 5 L/min). Highest V/Q at apex (well-ventilated, poorly perfused); lowest at base (poorly ventilated relative to perfusion). Redistribution of flow in HF."
+  },
+  {
+    "id": 120,
+    "chapter": 8,
+    "front": "What is the Henderson-Hasselbalch equation?",
+    "back": "pH = 6.1 + log([HCO3−] / (0.03 × PaCO2)). pH 7.4 when HCO3 = 24 mEq/L and PaCO2 = 40 mmHg. Foundation for acid-base interpretation."
+  },
+  {
+    "id": 121,
+    "chapter": 9,
+    "front": "What is the GOLD definition of COPD?",
+    "back": "Post-bronchodilator FEV1/FVC <0.70 in a patient with respiratory symptoms (dyspnea, cough, sputum) and exposure history. Severity by FEV1: GOLD 1 ≥80%, 2 50–79%, 3 30–49%, 4 <30%."
+  },
+  {
+    "id": 122,
+    "chapter": 9,
+    "front": "What is the most effective intervention to slow COPD progression?",
+    "back": "Smoking cessation — the only proven intervention that reduces the rate of FEV1 decline. Lung Health Study confirmed benefit at all stages."
+  },
+  {
+    "id": 123,
+    "chapter": 9,
+    "front": "What is the difference between emphysema and chronic bronchitis?",
+    "back": "Emphysema: destruction of alveolar walls and loss of elastic recoil — 'pink puffer.' Chronic bronchitis: productive cough for ≥3 months/year for ≥2 consecutive years — 'blue bloater.' Both cause airflow obstruction."
+  },
+  {
+    "id": 124,
+    "chapter": 9,
+    "front": "What is the initial bronchodilator therapy for COPD?",
+    "back": "LAMA (long-acting muscarinic antagonist, e.g., tiotropium) or LABA (e.g., salmeterol, formoterol) — preferred over SABA alone. Combination LAMA+LABA for persistent symptoms."
+  },
+  {
+    "id": 125,
+    "chapter": 9,
+    "front": "When are inhaled corticosteroids (ICS) indicated in COPD?",
+    "back": "Added to LAMA+LABA in GOLD Group E patients (≥2 exacerbations or ≥1 requiring hospitalization) or those with asthma-COPD overlap, especially with blood eosinophils ≥300 cells/μL."
+  },
+  {
+    "id": 126,
+    "chapter": 9,
+    "front": "What oxygen saturation target is used in COPD exacerbation?",
+    "back": "Titrate to SpO2 88–92% to avoid hypercapnic respiratory drive suppression. Excessive O2 worsens hypercapnia via Haldane effect and decreased hypoxic respiratory drive."
+  },
+  {
+    "id": 127,
+    "chapter": 9,
+    "front": "What is asthma and how is it distinguished from COPD?",
+    "back": "Asthma: reversible airway obstruction with airway inflammation and hyperresponsiveness. FEV1/FVC improves ≥12% and 200 mL after bronchodilator. COPD: largely irreversible; FEV1/FVC <0.70 that persists after bronchodilator."
+  },
+  {
+    "id": 128,
+    "chapter": 9,
+    "front": "What is the step-up approach for poorly controlled asthma?",
+    "back": "Step 1: SABA PRN. Step 2: low-dose ICS. Step 3: low-dose ICS + LABA or medium-dose ICS. Step 4: medium-high ICS + LABA. Step 5: add LAMA, biologics (anti-IL-5, anti-IgE). Step 6: oral steroids."
+  },
+  {
+    "id": 129,
+    "chapter": 9,
+    "front": "What are the signs of life-threatening asthma (status asthmaticus)?",
+    "back": "Silent chest (no wheeze), cyanosis, bradycardia, hypotension, PaCO2 ≥45 mmHg (normal CO2 = air trapping → impending respiratory failure), exhaustion. Intubate if deteriorating."
+  },
+  {
+    "id": 130,
+    "chapter": 9,
+    "front": "What is the mechanism of roflumilast in COPD?",
+    "back": "PDE-4 inhibitor — reduces cyclic AMP degradation → anti-inflammatory effect. Used as add-on therapy for patients with frequent COPD exacerbations and chronic bronchitis (FEV1 <50%). Side effects: nausea, diarrhea, weight loss."
+  },
+  {
+    "id": 131,
+    "chapter": 9,
+    "front": "What is the role of systemic corticosteroids in COPD exacerbation?",
+    "back": "Prednisone 40 mg/day for 5 days — shortens recovery, reduces treatment failure, improves FEV1. No benefit beyond 5 days (REDUCE trial). Do not use long-term due to adverse effects."
+  },
+  {
+    "id": 132,
+    "chapter": 9,
+    "front": "What triggers an asthma exacerbation?",
+    "back": "Respiratory infections (rhinovirus), allergens (dust mites, pollen, pet dander), NSAIDs/aspirin (via arachidonic acid pathway), beta-blockers, exercise, cold air, GERD, stress, occupational irritants."
+  },
+  {
+    "id": 133,
+    "chapter": 9,
+    "front": "What is alpha-1 antitrypsin deficiency and its lung manifestation?",
+    "back": "Autosomal codominant deficiency of A1AT (major protease inhibitor). In lungs: unopposed neutrophil elastase destroys alveolar walls → panacinar emphysema (predominantly lower lobes). Treat with A1AT augmentation therapy."
+  },
+  {
+    "id": 134,
+    "chapter": 9,
+    "front": "What is the monoclonal antibody treatment for severe eosinophilic asthma?",
+    "back": "Anti-IL-5 therapy: mepolizumab, reslizumab, benralizumab — reduce eosinophil counts and asthma exacerbations. Also: omalizumab (anti-IgE) for allergic asthma, dupilumab (anti-IL-4/13) for type 2 asthma."
+  },
+  {
+    "id": 135,
+    "chapter": 9,
+    "front": "What does a COPD exacerbation management protocol include?",
+    "back": "Short-acting bronchodilators (SABA + SAMA), systemic corticosteroids (5 days), antibiotics if purulent sputum or infection (azithromycin, doxycycline, amoxicillin-clavulanate), O2 (titrated), consider NIPPV if acidotic (pH <7.35)."
+  },
+  {
+    "id": 136,
+    "chapter": 10,
+    "front": "What is the CURB-65 score and how is it used?",
+    "back": "Pneumonia severity: Confusion, Urea >7 mmol/L, Respiratory rate ≥30, BP <90/60, Age ≥65. Score 0–1: outpatient. Score 2: consider hospitalization. Score ≥3: ICU consideration."
+  },
+  {
+    "id": 137,
+    "chapter": 10,
+    "front": "What are the typical vs. atypical pneumonia organisms?",
+    "back": "Typical: S. pneumoniae (most common), H. influenzae, Klebsiella (alcoholics). Atypical: Mycoplasma pneumoniae, Chlamydophila pneumoniae, Legionella pneumophila. Atypicals lack cell wall (not visible on Gram stain)."
+  },
+  {
+    "id": 138,
+    "chapter": 10,
+    "front": "What is the treatment for community-acquired pneumonia (CAP) requiring hospitalization?",
+    "back": "Non-ICU: beta-lactam (amoxicillin-clavulanate, ceftriaxone) + macrolide, OR respiratory fluoroquinolone (levofloxacin, moxifloxacin) alone. ICU: beta-lactam + azithromycin or fluoroquinolone. Cover MRSA/Pseudomonas if risk factors."
+  },
+  {
+    "id": 139,
+    "chapter": 10,
+    "front": "What defines hospital-acquired pneumonia (HAP) vs. VAP?",
+    "back": "HAP: pneumonia ≥48h after admission, not intubated. VAP: pneumonia ≥48–72h after endotracheal intubation. Both treated with broader spectrum antibiotics covering Pseudomonas and MRSA."
+  },
+  {
+    "id": 140,
+    "chapter": 10,
+    "front": "What is the difference between exudative and transudative pleural effusion?",
+    "back": "Light's criteria: exudate if ANY of: pleural/serum protein >0.5, pleural/serum LDH >0.6, pleural LDH >2/3 ULN of serum LDH. Exudates: infection, malignancy, PE. Transudates: HF, cirrhosis, nephrotic syndrome."
+  },
+  {
+    "id": 141,
+    "chapter": 10,
+    "front": "What is an empyema and how is it managed?",
+    "back": "Infected pleural space with purulent fluid (pH <7.2, glucose <60, LDH >1000, positive culture). Requires chest tube drainage + antibiotics. If loculated: fibrinolytics (tPA + DNase) or VATS."
+  },
+  {
+    "id": 142,
+    "chapter": 10,
+    "front": "What is Legionella pneumonia and its distinguishing features?",
+    "back": "Gram-negative rod, contracted from water sources (cooling towers, showers). Pontiac fever (milder) vs. Legionnaires disease (severe pneumonia). Diagnosis: urinary Legionella antigen (serogroup 1). Treatment: fluoroquinolones or azithromycin."
+  },
+  {
+    "id": 143,
+    "chapter": 10,
+    "front": "What is Pneumocystis jirovecii pneumonia (PCP) and its classic presentation?",
+    "back": "Opportunistic fungal pneumonia in immunocompromised patients (HIV with CD4 <200, transplant, steroids). Classic: subacute dyspnea, dry cough, bilateral ground-glass infiltrates, elevated LDH. Treat with TMP-SMX."
+  },
+  {
+    "id": 144,
+    "chapter": 10,
+    "front": "What is aspiration pneumonia vs. aspiration pneumonitis?",
+    "back": "Pneumonitis: chemical injury from acidic gastric contents — bilateral lower lobe infiltrates, no fever early. Pneumonia: bacterial superinfection in at-risk patients (aspiration risk, poor dentition) — treat with antibiotics (anaerobic coverage: amoxicillin-clavulanate, clindamycin)."
+  },
+  {
+    "id": 145,
+    "chapter": 10,
+    "front": "What is parapneumonic effusion?",
+    "back": "Pleural effusion occurring in the setting of pneumonia. Uncomplicated: exudate with pH >7.2, no bacteria — resolve with antibiotics alone. Complicated: pH <7.2, bacteria present, or empyema — requires drainage."
+  },
+  {
+    "id": 146,
+    "chapter": 10,
+    "front": "What is pneumothorax and the Hamman sign?",
+    "back": "Air in the pleural space. Hamman sign: crunching sound with heartbeat (mediastinal crunch) in left pneumothorax. Tension pneumothorax: tracheal deviation, JVD, absent breath sounds, hypotension — emergent needle decompression."
+  },
+  {
+    "id": 147,
+    "chapter": 10,
+    "front": "What is the initial treatment for pulmonary embolism?",
+    "back": "Systemic anticoagulation: LMWH, UFH, or DOAC (rivaroxaban or apixaban — no bridge needed). Massive PE (shock/hypotension): systemic thrombolysis (tPA 100 mg over 2h) or surgical embolectomy."
+  },
+  {
+    "id": 148,
+    "chapter": 10,
+    "front": "What are the Wells criteria for PE?",
+    "back": "Clinical signs of DVT (3), PE most likely diagnosis (3), heart rate >100 (1.5), immobilization >3 days or surgery <4 weeks (1.5), prior PE/DVT (1.5), hemoptysis (1), malignancy (1). Score >4 = high probability."
+  },
+  {
+    "id": 149,
+    "chapter": 10,
+    "front": "What is the PERC rule?",
+    "back": "PE Rule-Out Criteria — all 8 must be negative to exclude PE without testing: age <50, HR <100, SpO2 >94%, no unilateral leg swelling, no hemoptysis, no recent surgery/trauma, no prior PE/DVT, no exogenous estrogen."
+  },
+  {
+    "id": 150,
+    "chapter": 10,
+    "front": "What is chylothorax and its cause?",
+    "back": "Pleural effusion with lymphatic fluid (triglycerides >110 mg/dL, milky white). Causes: thoracic duct injury (trauma, surgery), lymphoma, malignancy. Managed with low-fat diet/TPN, octreotide; surgery or pleurodesis if persistent."
+  },
+  {
+    "id": 151,
+    "chapter": 11,
+    "front": "What are the CT findings of usual interstitial pneumonia (UIP)?",
+    "back": "Bilateral, basal, subpleural reticular opacities with honeycombing ± traction bronchiectasis. Honeycombing is the hallmark of established fibrosis in IPF. Ground-glass opacity is less prominent than in NSIP."
+  },
+  {
+    "id": 152,
+    "chapter": 11,
+    "front": "What is the treatment for IPF?",
+    "back": "Antifibrotic agents: nintedanib (tyrosine kinase inhibitor) or pirfenidone (anti-inflammatory/antifibrotic) — slow FVC decline but do not reverse fibrosis. Lung transplant for eligible patients. No role for systemic steroids."
+  },
+  {
+    "id": 153,
+    "chapter": 11,
+    "front": "What are the WHO groups of pulmonary hypertension?",
+    "back": "Group 1: PAH (idiopathic, connective tissue, HIV, drugs). Group 2: Left heart disease. Group 3: Lung disease/hypoxia. Group 4: CTEPH (chronic thromboembolic). Group 5: Unclear/multifactorial."
+  },
+  {
+    "id": 154,
+    "chapter": 11,
+    "front": "What defines pulmonary arterial hypertension (PAH)?",
+    "back": "Mean pulmonary arterial pressure (mPAP) >20 mmHg at rest with pulmonary vascular resistance (PVR) >3 Wood units and PCWP ≤15 mmHg on right heart catheterization."
+  },
+  {
+    "id": 155,
+    "chapter": 11,
+    "front": "What are the targeted PAH therapies?",
+    "back": "1) Prostacyclin analogues: epoprostenol (IV), treprostinil, iloprost. 2) ERA (endothelin receptor antagonists): bosentan, ambrisentan, macitentan. 3) PDE-5 inhibitors: sildenafil, tadalafil. 4) Soluble guanylate cyclase stimulators: riociguat."
+  },
+  {
+    "id": 156,
+    "chapter": 11,
+    "front": "What is sarcoidosis and its pulmonary manifestations?",
+    "back": "Systemic granulomatous disease (non-caseating granulomas). Pulmonary: bilateral hilar lymphadenopathy (most common), ILD, restrictive pattern on PFTs. Löfgren syndrome: hilar adenopathy + erythema nodosum + arthritis — good prognosis."
+  },
+  {
+    "id": 157,
+    "chapter": 11,
+    "front": "What is hypersensitivity pneumonitis (HP)?",
+    "back": "Immune-mediated ILD from repeated inhalation of organic antigens (farmer's lung: thermophilic actinomycetes, bird fancier's lung: avian proteins). Acute, subacute, or chronic forms. CT: centrilobular nodules, mosaic attenuation."
+  },
+  {
+    "id": 158,
+    "chapter": 11,
+    "front": "What connective tissue disease most commonly causes ILD?",
+    "back": "Systemic sclerosis (scleroderma) — ILD and pulmonary HTN are leading causes of death. Pattern: NSIP (ground-glass > honeycombing) more common than UIP. Also: RA, SLE, Sjögren, polymyositis/dermatomyositis."
+  },
+  {
+    "id": 159,
+    "chapter": 11,
+    "front": "What is the 6-minute walk test used for in pulmonary disease?",
+    "back": "Measures functional exercise capacity — distance walked in 6 minutes. Used to assess severity, guide management, monitor progression, and predict prognosis in ILD and PAH. Desaturation during test is significant."
+  },
+  {
+    "id": 160,
+    "chapter": 11,
+    "front": "What is CTEPH and its treatment?",
+    "back": "Chronic Thromboembolic Pulmonary Hypertension (WHO Group 4) — unresolved clots organize into fibrotic obstructions. Treatment: pulmonary endarterectomy (surgery of choice); riociguat for inoperable cases; balloon pulmonary angioplasty."
+  },
+  {
+    "id": 161,
+    "chapter": 11,
+    "front": "What DLCO and spirometry pattern is seen in ILD?",
+    "back": "Restrictive pattern: reduced TLC, FVC, DLCO with preserved FEV1/FVC ratio. Low DLCO reflects reduced gas exchange surface area from fibrosis. Correlates with prognosis in IPF."
+  },
+  {
+    "id": 162,
+    "chapter": 11,
+    "front": "What is pulmonary Langerhans cell histiocytosis (PLCH)?",
+    "back": "Cystic and nodular ILD in smokers — infiltration of Langerhans cells. CT: upper-lobe cysts and nodules. Treatment: smoking cessation (key), steroids for progressive disease. May cause pneumothorax."
+  },
+  {
+    "id": 163,
+    "chapter": 11,
+    "front": "What is the Eisenmenger syndrome?",
+    "back": "Reversal of L→R intracardiac shunt to R→L due to pulmonary vascular disease. Cyanosis, erythrocytosis, clubbing. Once established, surgical repair contraindicated. Treat with targeted PAH therapy."
+  },
+  {
+    "id": 164,
+    "chapter": 11,
+    "front": "What is acute exacerbation of IPF (AE-IPF)?",
+    "back": "Acute respiratory decline (within 30 days) with new bilateral GGOs on CT not explained by fluid overload/PE. High mortality (>50%). Treat: high-dose steroids, supportive care. Consider transplant listing urgently."
+  },
+  {
+    "id": 165,
+    "chapter": 11,
+    "front": "What are the lung biopsy patterns in ILD?",
+    "back": "UIP (fibrosis + honeycombing + fibroblastic foci) → IPF. NSIP (uniform GGO/fibrosis, good response to steroids) → connective tissue disease. DIP (diffuse macrophage filling) → smokers. COP (organizing pneumonia) → infection, drugs."
+  },
+  {
+    "id": 166,
+    "chapter": 12,
+    "front": "What is the pathophysiology of GERD?",
+    "back": "Transient lower esophageal sphincter relaxations (TLESRs) allow gastric acid reflux into esophagus. Exacerbated by hiatal hernia, obesity, large meals, alcohol, caffeine, medications (CCBs, nitrates, anticholinergics)."
+  },
+  {
+    "id": 167,
+    "chapter": 12,
+    "front": "What is Barrett esophagus and its risk of malignancy?",
+    "back": "Intestinal metaplasia (columnar epithelium replacing squamous) from chronic GERD. Risk of esophageal adenocarcinoma: ~0.5%/year in Barrett without dysplasia; 6%/year in high-grade dysplasia. Requires endoscopic surveillance."
+  },
+  {
+    "id": 168,
+    "chapter": 12,
+    "front": "What is the mechanism of proton pump inhibitors (PPIs)?",
+    "back": "Irreversibly inhibit H+/K+-ATPase (proton pump) in gastric parietal cells — must be taken before meals (activated by food). Most potent acid suppressors. Activate as pro-drugs requiring acidic environment."
+  },
+  {
+    "id": 169,
+    "chapter": 12,
+    "front": "What are the complications of long-term PPI use?",
+    "back": "Hypomagnesemia, hyponatremia, vitamin B12 and iron deficiency, bone loss (fracture risk), C. difficile infection, community-acquired pneumonia (theoretical), SIBO, rebound hypersecretion on discontinuation."
+  },
+  {
+    "id": 170,
+    "chapter": 12,
+    "front": "What is Helicobacter pylori and its role in PUD?",
+    "back": "H. pylori: gram-negative spiral rod, colonizes gastric antrum. Associated with 90% of duodenal ulcers and 70% of gastric ulcers. Mechanism: disrupts mucus barrier, increases acid secretion, induces inflammation via urease."
+  },
+  {
+    "id": 171,
+    "chapter": 12,
+    "front": "What is the 'test and treat' strategy for H. pylori?",
+    "back": "In patients <60 years without alarm symptoms, test (urea breath test or stool antigen) and treat if positive without endoscopy. Eradication reduces PUD recurrence and MALToma regression."
+  },
+  {
+    "id": 172,
+    "chapter": 12,
+    "front": "What is the first-line H. pylori eradication regimen?",
+    "back": "Clarithromycin triple therapy (PPI + clarithromycin + amoxicillin × 14 days) OR bismuth quadruple therapy (PPI + bismuth + metronidazole + tetracycline × 14 days) — preferred in clarithromycin-resistant areas or prior macrolide exposure."
+  },
+  {
+    "id": 173,
+    "chapter": 12,
+    "front": "What are alarm symptoms in GERD/dyspepsia requiring urgent endoscopy?",
+    "back": "Dysphagia, odynophagia, unintentional weight loss, hematemesis, melena, palpable mass, iron deficiency anemia, vomiting, age >60 with new symptoms ('ALARM' features)."
+  },
+  {
+    "id": 174,
+    "chapter": 12,
+    "front": "What is Zollinger-Ellison syndrome?",
+    "back": "Gastrin-secreting tumor (gastrinoma), usually in pancreas/duodenum. Causes recurrent severe peptic ulcers, refractory GERD, diarrhea. Diagnose with fasting serum gastrin >1000 pg/mL. Part of MEN-1 syndrome."
+  },
+  {
+    "id": 175,
+    "chapter": 12,
+    "front": "What is the difference between gastric and duodenal ulcers regarding malignancy risk?",
+    "back": "Gastric ulcers carry malignancy risk (gastric adenocarcinoma) — all gastric ulcers require endoscopic follow-up at 8–12 weeks to confirm healing and rebiopsy if not healed. Duodenal ulcers are essentially never malignant."
+  },
+  {
+    "id": 176,
+    "chapter": 12,
+    "front": "What is the role of NSAIDs in PUD and gastroprotection?",
+    "back": "NSAIDs inhibit COX-1 → reduced prostaglandin synthesis → decreased mucus and bicarbonate secretion, reduced mucosal blood flow. Gastroprotection: PPI co-therapy, misoprostol (PGE1 analogue), or use selective COX-2 inhibitors."
+  },
+  {
+    "id": 177,
+    "chapter": 12,
+    "front": "What is eosinophilic esophagitis (EoE)?",
+    "back": "Chronic immune-mediated esophageal disease. Symptoms: dysphagia (rings), food impaction, heartburn refractory to PPIs. Histology: ≥15 eos/hpf on esophageal biopsy. Treatment: PPI trial, swallowed fluticasone, dietary elimination, esophageal dilation."
+  },
+  {
+    "id": 178,
+    "chapter": 12,
+    "front": "What is Mallory-Weiss tear?",
+    "back": "Mucosal laceration at gastroesophageal junction from forceful vomiting/retching. Presents with hematemesis after repeated vomiting. Usually self-limiting; endoscopy confirms; treat with IV PPI. Boerhaave syndrome = full-thickness esophageal tear."
+  },
+  {
+    "id": 179,
+    "chapter": 12,
+    "front": "What causes an elevated serum gastrin level?",
+    "back": "Gastrinoma (ZES), PPI use (most common), H. pylori, atrophic gastritis, pernicious anemia, vagotomy. PPI-induced: gastrin typically 1.5–3× ULN; ZES: >1000 pg/mL with low gastric pH."
+  },
+  {
+    "id": 180,
+    "chapter": 12,
+    "front": "What is the Dieulafoy lesion?",
+    "back": "Congenitally large tortuous submucosal artery protruding through tiny mucosal defect — major cause of occult GI bleeding. Located in proximal stomach (fundus/body). Treated endoscopically (clip, cautery)."
+  },
+  {
+    "id": 181,
+    "chapter": 13,
+    "front": "What distinguishes Crohn's disease from ulcerative colitis?",
+    "back": "Crohn's: transmural, skip lesions, any GI tract (terminal ileum most common), non-caseating granulomas, risk of fistulas/strictures. UC: mucosal only, continuous from rectum proximally, no granulomas, risk of toxic megacolon."
+  },
+  {
+    "id": 182,
+    "chapter": 13,
+    "front": "What are the extraintestinal manifestations of IBD?",
+    "back": "Eyes: uveitis, episcleritis. Joints: peripheral arthritis, ankylosing spondylitis (HLA-B27). Skin: pyoderma gangrenosum, erythema nodosum. Liver: PSC (UC>CD). Bones: osteoporosis. Kidneys: oxalate stones (Crohn)."
+  },
+  {
+    "id": 183,
+    "chapter": 13,
+    "front": "What is primary sclerosing cholangitis (PSC) and its IBD association?",
+    "back": "PSC: chronic fibro-obliterative disease of bile ducts → cholestasis, cirrhosis. Associated with UC in 70–80% of PSC cases. Bead-on-a-string appearance on MRCP. Risk of cholangiocarcinoma. No effective medical therapy; transplant for end-stage."
+  },
+  {
+    "id": 184,
+    "chapter": 13,
+    "front": "What is the initial treatment for mild-moderate UC?",
+    "back": "5-ASA (mesalamine): topical (suppository for proctitis, enema for left-sided disease) or oral for extensive disease. Sulfasalazine for UC with arthritis (sulfapyridine carrier). Add steroids for moderate-severe flares."
+  },
+  {
+    "id": 185,
+    "chapter": 13,
+    "front": "What is the mechanism of biologics in IBD?",
+    "back": "Anti-TNF: infliximab, adalimumab (UC and CD). Anti-integrin (vedolizumab): blocks α4β7-MAdCAM-1, gut-selective. Anti-IL-12/23 (ustekinumab): for CD. JAK inhibitors (tofacitinib): UC. Used for moderate-severe IBD or steroid-dependent."
+  },
+  {
+    "id": 186,
+    "chapter": 13,
+    "front": "What is toxic megacolon and how is it managed?",
+    "back": "Transverse colon dilation >6 cm with systemic toxicity (fever, tachycardia, leukocytosis) in UC. Precipitants: opioids, anticholinergics, hypokalemia, colonoscopy. Initial: bowel rest, IV steroids, antibiotics. Surgery (colectomy) if no improvement in 48–72h."
+  },
+  {
+    "id": 187,
+    "chapter": 13,
+    "front": "What is the malignancy risk in IBD and its surveillance?",
+    "back": "UC: colorectal cancer risk increases after 8 years of pancolitis. CD: also increased CRC risk. Surveillance colonoscopy with random biopsies (4 biopsies per 10 cm) every 1–2 years starting after 8 years of extensive disease."
+  },
+  {
+    "id": 188,
+    "chapter": 13,
+    "front": "What is the Montreal classification of Crohn's disease?",
+    "back": "Location: L1 ileal, L2 colonic, L3 ileocolonic, L4 upper GI. Behavior: B1 non-stricturing/non-penetrating, B2 stricturing, B3 penetrating. Modifier: p = perianal disease. Guides therapy and surgical planning."
+  },
+  {
+    "id": 189,
+    "chapter": 13,
+    "front": "What is methotrexate's role in IBD?",
+    "back": "Immunomodulator (folate antagonist) used for steroid-dependent Crohn's disease to maintain remission. Less effective for UC. Requires folic acid supplementation; contraindicated in pregnancy (teratogenic)."
+  },
+  {
+    "id": 190,
+    "chapter": 13,
+    "front": "What infections are associated with IBD patients on biologics?",
+    "back": "Reactivation of TB (screen with PPD/IGRA before starting anti-TNF), hepatitis B reactivation, Pneumocystis, opportunistic infections. Screen for latent TB, hepatitis B, and update vaccinations before starting immunosuppressives."
+  },
+  {
+    "id": 191,
+    "chapter": 14,
+    "front": "What are the Child-Pugh and MELD scores used for in cirrhosis?",
+    "back": "Child-Pugh: bilirubin, albumin, PT/INR, ascites, encephalopathy — grades A/B/C surgical risk. MELD (bilirubin, creatinine, INR): predicts 90-day mortality; used for liver transplant prioritization (MELD >15 consider listing)."
+  },
+  {
+    "id": 192,
+    "chapter": 14,
+    "front": "What is the first-line treatment for uncomplicated ascites in cirrhosis?",
+    "back": "Sodium restriction (<2g/day) + aldosterone antagonist spironolactone (100–400 mg/day) ± loop diuretic furosemide (40–160 mg/day) in ratio 100:40 to maintain normokalemia."
+  },
+  {
+    "id": 193,
+    "chapter": 14,
+    "front": "What is spontaneous bacterial peritonitis (SBP) and its diagnosis?",
+    "back": "Infection of ascitic fluid without visible perforation. Diagnose: ascitic PMN ≥250 cells/μL on paracentesis. Treat: cefotaxime 2g IV q8h × 5 days. SBP prophylaxis: norfloxacin or TMP-SMX in high-risk patients."
+  },
+  {
+    "id": 194,
+    "chapter": 14,
+    "front": "What is hepatic encephalopathy and its management?",
+    "back": "Neuropsychiatric dysfunction from ammonia (and other toxins) in cirrhosis. Grades 1–4 (drowsiness to coma). Treat: lactulose (reduce colonic NH3 production), rifaximin (gut antibiotic), identify precipitants (infection, GI bleed, hypokalemia, constipation)."
+  },
+  {
+    "id": 195,
+    "chapter": 14,
+    "front": "What is the hepatorenal syndrome (HRS) and its treatment?",
+    "back": "Functional renal failure in severe cirrhosis — no intrinsic renal lesion. HRS-1 (AKI): rapid, often precipitated by SBP. HRS-2 (CKD): slower. Treat HRS-1: terlipressin + albumin (8A trial). TIPS or transplant for refractory cases."
+  },
+  {
+    "id": 196,
+    "chapter": 14,
+    "front": "What is acetaminophen hepatotoxicity and the antidote?",
+    "back": "APAP overdose → NAPQI toxic metabolite saturates glutathione → hepatocyte necrosis. Treat with N-acetylcysteine (NAC) — restores glutathione. Effective if given within 24h. Use Rumack-Matthew nomogram to assess risk."
+  },
+  {
+    "id": 197,
+    "chapter": 14,
+    "front": "What are the serology patterns of acute vs. chronic hepatitis B?",
+    "back": "Acute: HBsAg+, HBeAg+, IgM anti-HBc+, anti-HBs–. Resolved: HBsAg–, anti-HBs+, IgG anti-HBc+. Chronic: HBsAg+ >6 months, IgG anti-HBc+. Immunized: anti-HBs+ only."
+  },
+  {
+    "id": 198,
+    "chapter": 14,
+    "front": "What are the indications for treating chronic hepatitis B?",
+    "back": "HBeAg+ with HBV DNA >20,000 IU/mL + elevated ALT; HBeAg– with HBV DNA >2,000 IU/mL + elevated ALT; Any HBV with cirrhosis; Immunosuppression/chemotherapy. Treat: tenofovir (preferred) or entecavir."
+  },
+  {
+    "id": 199,
+    "chapter": 14,
+    "front": "What is the treatment for hepatitis C?",
+    "back": "Direct-acting antivirals (DAAs): sofosbuvir-based regimens (sofosbuvir/velpatasvir or glecaprevir/pibrentasvir) — 8–12 weeks, >95% SVR (cure). SVR12 = sustained virologic response at 12 weeks post-treatment."
+  },
+  {
+    "id": 200,
+    "chapter": 14,
+    "front": "What is NAFLD/NASH and its progression?",
+    "back": "NAFLD: fat in liver (>5% steatosis) without alcohol. NASH: steatohepatitis (inflammation + ballooning). Progression: steatosis → NASH → cirrhosis → HCC. Risk factors: obesity, T2DM, dyslipidemia. No approved pharmacotherapy yet (resmetirom recently FDA-approved 2024)."
+  },
+  {
+    "id": 201,
+    "chapter": 14,
+    "front": "What is the TIPS procedure and when is it used?",
+    "back": "Transjugular Intrahepatic Portosystemic Shunt — creates communication between portal and hepatic veins, reducing portal pressure. Indications: refractory ascites, recurrent variceal bleeding, BCS. Contraindications: HE, right heart failure, severe hepatic dysfunction."
+  },
+  {
+    "id": 202,
+    "chapter": 14,
+    "front": "What is Wilson disease and its triad?",
+    "back": "Autosomal recessive copper metabolism disorder (ATP7B mutation). Triad: liver disease (cirrhosis), neuropsychiatric symptoms (dysarthria, tremor), Kayser-Fleischer rings (corneal copper deposits). Treat: D-penicillamine, trientine, zinc."
+  },
+  {
+    "id": 203,
+    "chapter": 14,
+    "front": "What is hemochromatosis and its treatment?",
+    "back": "Autosomal recessive iron overload (HFE gene mutation C282Y). Hepatic cirrhosis, DM, skin bronzing, cardiomyopathy, hypogonadism, arthropathy. Treat: therapeutic phlebotomy (500 mL every 1–2 weeks to ferritin <50)."
+  },
+  {
+    "id": 204,
+    "chapter": 14,
+    "front": "What is primary biliary cholangitis (PBC)?",
+    "back": "Autoimmune destruction of intrahepatic bile ducts. Presents with fatigue, pruritus, jaundice. Labs: elevated ALP/GGT. AMA (anti-mitochondrial antibodies) positive in >95%. Treatment: ursodeoxycholic acid (UDCA); obeticholic acid second-line."
+  },
+  {
+    "id": 205,
+    "chapter": 14,
+    "front": "What are the criteria for liver transplant listing (UNOS)?",
+    "back": "MELD ≥15, Child-Pugh C, or specific complications: SBP, HRS, recurrent variceal bleeding, HCC within Milan criteria (single ≤5cm or ≤3 lesions each ≤3cm), hepatic hydrothorax, intractable pruritus in cholestatic disease."
+  },
+  {
+    "id": 206,
+    "chapter": 15,
+    "front": "What are the two most common causes of acute pancreatitis?",
+    "back": "Gallstones (40–70%) and alcohol (25–35%) account for >80% of acute pancreatitis cases. Mnemonic: GET SMASHED (Gallstones, EtOH, Trauma, Steroids, Mumps, Autoimmune, Scorpion venom, Hypertriglyceridemia/Hypercalcemia, ERCP, Drugs)."
+  },
+  {
+    "id": 207,
+    "chapter": 15,
+    "front": "What is the Ranson criteria used for in pancreatitis?",
+    "back": "Predicts severity at 48h. At admission: age >55, WBC >16K, glucose >200, LDH >350, AST >250. At 48h: Ca <8, HCT drop >10%, BUN rise >5, pO2 <60, base deficit >4, fluid sequestration >6L. Score ≥3 = severe."
+  },
+  {
+    "id": 208,
+    "chapter": 15,
+    "front": "What is the initial management of acute pancreatitis?",
+    "back": "Aggressive IV hydration (lactated Ringer's preferred over NS — reduces SIRS), NPO initially, pain control (opioids), correct electrolytes. Antibiotics NOT recommended routinely (only for confirmed infected necrosis)."
+  },
+  {
+    "id": 209,
+    "chapter": 15,
+    "front": "What is chronic pancreatitis and its classic imaging finding?",
+    "back": "Irreversible pancreatic damage: fibrosis, ductal changes, exocrine/endocrine insufficiency. Calcifications in pancreatic duct on CT/KUB — pathognomonic. Causes: alcohol (#1), genetic (CFTR, PRSS1), autoimmune, tropical."
+  },
+  {
+    "id": 210,
+    "chapter": 15,
+    "front": "What is Courvoisier's sign?",
+    "back": "Painless jaundice with a palpable, non-tender gallbladder — suggests malignant biliary obstruction (pancreatic head carcinoma, cholangiocarcinoma). Gallstones cause painful jaundice with a non-palpable, fibrotic gallbladder."
+  },
+  {
+    "id": 211,
+    "chapter": 15,
+    "front": "What are the indications for ERCP in biliary disease?",
+    "back": "Cholangitis (urgent), common bile duct stone with obstruction, suspected choledocholithiasis on imaging, biliary leak post-surgery. Not first-line for uncomplicated gallstones (use laparoscopic cholecystectomy)."
+  },
+  {
+    "id": 212,
+    "chapter": 15,
+    "front": "What is Charcot's triad and Reynolds pentad?",
+    "back": "Charcot's triad: fever, RUQ pain, jaundice — acute cholangitis. Reynolds pentad: Charcot's triad + mental status changes + hypotension/septic shock — severe/suppurative cholangitis (high mortality; urgent ERCP)."
+  },
+  {
+    "id": 213,
+    "chapter": 15,
+    "front": "What is the difference between cholelithiasis, cholecystitis, and choledocholithiasis?",
+    "back": "Cholelithiasis: stones in gallbladder. Cholecystitis: gallbladder wall inflammation (Murphy sign positive). Choledocholithiasis: stone in common bile duct (elevated bilirubin, ALP; risk of cholangitis/pancreatitis)."
+  },
+  {
+    "id": 214,
+    "chapter": 15,
+    "front": "What is autoimmune pancreatitis (AIP) and its distinguishing feature?",
+    "back": "Type 1 AIP: IgG4-related systemic disease; sausage-shaped pancreas on CT, elevated IgG4, responds dramatically to steroids. Type 2: duct-centric without IgG4 elevation, associated with IBD. Can mimic pancreatic cancer."
+  },
+  {
+    "id": 215,
+    "chapter": 15,
+    "front": "What is the tumor marker for pancreatic cancer?",
+    "back": "CA 19-9 — used for monitoring treatment response and recurrence, NOT screening (low sensitivity/specificity). CEA sometimes elevated. Diagnosis: CT or EUS with biopsy. Only 20% resectable at presentation."
+  },
+  {
+    "id": 216,
+    "chapter": 15,
+    "front": "What is exocrine pancreatic insufficiency (EPI) and its treatment?",
+    "back": "Inadequate digestive enzyme secretion (lipase, amylase, protease) → steatorrhea, fat malabsorption, weight loss. Causes: chronic pancreatitis, CF, post-Whipple. Treat: pancreatic enzyme replacement therapy (PERT) with meals."
+  },
+  {
+    "id": 217,
+    "chapter": 15,
+    "front": "What is the walled-off necrosis in pancreatitis?",
+    "back": "Mature encapsulated collection of pancreatic necrosis (solid + liquid) ≥4 weeks after acute necrotizing pancreatitis. Requires drainage if infected or symptomatic (endoscopic, radiologic, or surgical necrosectomy)."
+  },
+  {
+    "id": 218,
+    "chapter": 15,
+    "front": "What are the risk factors for gallstone formation?",
+    "back": "4 F's: Fat (obesity), Female, Fertile (estrogen), Forty (age). Also: rapid weight loss, prolonged fasting/TPN, ileal disease (Crohn's) → bile salt malabsorption, hemolytic anemia (pigment stones), family history."
+  },
+  {
+    "id": 219,
+    "chapter": 15,
+    "front": "What is the treatment for acute cholangitis?",
+    "back": "IV antibiotics (covering gram-negative rods and anaerobes: piperacillin-tazobactam, or ciprofloxacin + metronidazole) + urgent biliary decompression (ERCP within 24–48h for mild-moderate; <24h for severe/septic)."
+  },
+  {
+    "id": 220,
+    "chapter": 15,
+    "front": "What laboratory pattern suggests biliary obstruction vs. hepatocellular injury?",
+    "back": "Biliary obstruction: disproportionate elevation of ALP and GGT with modest aminotransferase rise. Hepatocellular (hepatitis): marked AST/ALT elevation (>10× ULN) with modest ALP rise. Both cause hyperbilirubinemia."
+  },
+  {
+    "id": 221,
+    "chapter": 16,
+    "front": "What is the first step in interpreting an acid-base disorder?",
+    "back": "Check pH → determine primary disorder. Then check PaCO2 (respiratory) and HCO3 (metabolic). Calculate expected compensation to see if it's simple or mixed."
+  },
+  {
+    "id": 222,
+    "chapter": 16,
+    "front": "What is the anion gap and its normal range?",
+    "back": "AG = Na − (Cl + HCO3). Normal: 8–12 mEq/L (with albumin correction: +2.5 mEq/L per 1g/dL decrease in albumin). Elevated AG = MUDPILES (Methanol, Uremia, DKA, Propylene glycol, Isoniazid/Iron, Lactic acidosis, Ethylene glycol, Salicylates)."
+  },
+  {
+    "id": 223,
+    "chapter": 16,
+    "front": "What is the treatment for severe hyperkalemia (K >6.5 mEq/L or ECG changes)?",
+    "back": "1) Calcium gluconate (membrane stabilization — immediate). 2) Insulin + glucose (shift K into cells). 3) Sodium bicarbonate (alkalosis shifts K intracellularly). 4) Kayexalate/patiromer (elimination). 5) Dialysis if refractory."
+  },
+  {
+    "id": 224,
+    "chapter": 16,
+    "front": "What ECG changes are seen in hyperkalemia?",
+    "back": "Progressive: peaked T waves → widened PR → widened QRS → sine wave pattern → ventricular fibrillation. Peaked T waves are the earliest change."
+  },
+  {
+    "id": 225,
+    "chapter": 16,
+    "front": "What is the initial fluid of choice for hypovolemic hyponatremia?",
+    "back": "Isotonic saline (0.9% NaCl) — corrects volume deficit, which is the primary problem. Correction of sodium follows. Maximum correction rate: 8–10 mEq/L per 24 hours to prevent osmotic demyelination syndrome (central pontine myelinolysis)."
+  },
+  {
+    "id": 226,
+    "chapter": 16,
+    "front": "What is SIADH and its classic laboratory findings?",
+    "back": "Syndrome of Inappropriate ADH: plasma osmolality <275 mOsm/kg with urine osmolality >100, urine Na >20 mEq/L, euvolemia, normal renal/adrenal/thyroid function. Causes: CNS disease, malignancy (lung SCLC), drugs, pulmonary disease."
+  },
+  {
+    "id": 227,
+    "chapter": 16,
+    "front": "What is diabetes insipidus (DI) and how are central and nephrogenic DI distinguished?",
+    "back": "DI: insufficient ADH effect → polyuria + dilute urine. Central DI: lacks ADH (pituitary/hypothalamic lesion) → responds to desmopressin (DDAVP). Nephrogenic DI: renal resistance to ADH (lithium, hypercalcemia, mutations) → does NOT respond to DDAVP."
+  },
+  {
+    "id": 228,
+    "chapter": 16,
+    "front": "What is the treatment for DKA?",
+    "back": "IV regular insulin infusion, aggressive IV NS hydration (replace deficit), potassium replacement (add K to fluids when K <5.5 mEq/L, as insulin drives K intracellularly), transition to SQ insulin when AG normalizes and patient can eat."
+  },
+  {
+    "id": 229,
+    "chapter": 16,
+    "front": "What is the Fanconi syndrome?",
+    "back": "Generalized proximal tubular dysfunction: glycosuria, aminoaciduria, phosphaturia, uricosuria, type 2 RTA, rickets/osteomalacia. Causes: cystinosis, Wilson disease, tenofovir nephrotoxicity, multiple myeloma."
+  },
+  {
+    "id": 230,
+    "chapter": 16,
+    "front": "What is a non-anion gap metabolic acidosis (NAGMA) and common causes?",
+    "back": "Normal AG with low HCO3. Mnemonic HARDASS: Hyperalimentation, Addison disease, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline excess. Urine anion gap distinguishes RTA (positive UAG) from GI loss (negative UAG)."
+  },
+  {
+    "id": 231,
+    "chapter": 16,
+    "front": "What is renal tubular acidosis Type 1 (distal RTA)?",
+    "back": "Inability to secrete H+ in collecting duct → urine pH >5.5 despite acidosis. Causes: Sjögren syndrome, SLE, amphotericin B. Complications: hypokalemia, nephrolithiasis (CaP stones), nephrocalcinosis. Treat with citrate/bicarbonate."
+  },
+  {
+    "id": 232,
+    "chapter": 16,
+    "front": "What is renal tubular acidosis Type 4 (hyperkalemic RTA)?",
+    "back": "Aldosterone deficiency or resistance → impaired H+ and K+ secretion in collecting duct → hyperkalemic NAGMA. Most common RTA type. Causes: DM (hyporeninemic hypoaldosteronism), ACE inhibitors, spironolactone, Addison disease."
+  },
+  {
+    "id": 233,
+    "chapter": 16,
+    "front": "What is the expected renal compensation for metabolic alkalosis?",
+    "back": "Expected PaCO2 = 0.7 × HCO3 + 21 (± 2). Respiratory compensation is limited — never below PaCO2 55 mmHg to avoid hypoxemia. Persistent alkalosis → check urine Cl (low <20 = chloride-responsive, vomiting/diuretics; high >20 = hyperaldosteronism)."
+  },
+  {
+    "id": 234,
+    "chapter": 16,
+    "front": "What is the TTKG (transtubular potassium gradient) used for?",
+    "back": "TTKG = (Urine K × Plasma Osm) / (Plasma K × Urine Osm). TTKG >10 with hyperkalemia = appropriate aldosterone response. TTKG <5 with hyperkalemia = hypoaldosteronism or aldosterone resistance (Type 4 RTA)."
+  },
+  {
+    "id": 235,
+    "chapter": 16,
+    "front": "What is the treatment for hypercalcemia of malignancy?",
+    "back": "IV normal saline (aggressive hydration first), loop diuretics after volume resuscitation, bisphosphonate (zoledronic acid) for lasting effect, calcitonin for rapid lowering. Dialysis in severe refractory cases."
+  },
+  {
+    "id": 236,
+    "chapter": 17,
+    "front": "How is AKI defined by KDIGO criteria?",
+    "back": "Increase in serum creatinine ≥0.3 mg/dL within 48h, OR ≥50% increase within 7 days, OR urine output <0.5 mL/kg/h for ≥6h. Staged 1–3 by severity."
+  },
+  {
+    "id": 237,
+    "chapter": 17,
+    "front": "What is the FENa and how does it differentiate AKI?",
+    "back": "FENa = (Urine Na × Plasma Cr) / (Plasma Na × Urine Cr) × 100%. FENa <1% = prerenal (avid Na retention). FENa >2% = intrinsic (ATN). FEurea (<35%) better in diuretic users. Not reliable in CKD, contrast nephropathy."
+  },
+  {
+    "id": 238,
+    "chapter": 17,
+    "front": "What is acute tubular necrosis (ATN) and its causes?",
+    "back": "Most common intrinsic AKI. Causes: ischemia (shock, hypotension) and nephrotoxins (aminoglycosides, IV contrast, cisplatin, myoglobin). UA: muddy brown granular casts. Course: oliguric phase → diuretic phase → recovery."
+  },
+  {
+    "id": 239,
+    "chapter": 17,
+    "front": "What urinalysis finding is associated with acute interstitial nephritis (AIN)?",
+    "back": "White cell casts, WBCs (sterile pyuria), eosinophiluria (Hansel stain). Classic triad: fever, rash, eosinophilia — but seen only in <30% of drug-induced AIN. Causes: antibiotics (PCN, sulfa), NSAIDs, PPIs."
+  },
+  {
+    "id": 240,
+    "chapter": 17,
+    "front": "What are the indications for emergent dialysis in AKI?",
+    "back": "AEIOU: Acidosis (pH <7.1), Electrolyte disturbance (K >6.5 refractory), Intoxications (dialyzable: methanol, ethylene glycol, lithium, aspirin), Overload (pulmonary edema refractory to diuretics), Uremic symptoms (pericarditis, encephalopathy)."
+  },
+  {
+    "id": 241,
+    "chapter": 17,
+    "front": "What is contrast-induced AKI and how is it prevented?",
+    "back": "AKI within 48–72h of iodinated contrast. Risk: CKD (eGFR <30), DM, volume depletion, high contrast volume. Prevention: IV isotonic saline hydration before/after contrast; minimize contrast volume; hold NSAIDs/nephrotoxins; N-acetylcysteine (controversial)."
+  },
+  {
+    "id": 242,
+    "chapter": 17,
+    "front": "What is the classic presentation of acute glomerulonephritis?",
+    "back": "Nephritic syndrome: hematuria (RBC casts on UA — pathognomonic), hypertension, edema, oliguria, proteinuria (<3.5 g/day). RBC casts indicate glomerular inflammation (GN vs. lower urinary tract)."
+  },
+  {
+    "id": 243,
+    "chapter": 17,
+    "front": "What is rapidly progressive glomerulonephritis (RPGN) and its types?",
+    "back": "AKI with crescentic GN on biopsy. Type 1: anti-GBM (Goodpasture — IgG linear deposits). Type 2: immune complex (post-infectious, lupus, IgA — granular deposits). Type 3: pauci-immune (ANCA-vasculitis — no immune deposits)."
+  },
+  {
+    "id": 244,
+    "chapter": 17,
+    "front": "What is the treatment for anti-GBM disease (Goodpasture)?",
+    "back": "Urgent plasmapheresis (remove anti-GBM antibodies) + cyclophosphamide + high-dose steroids. Early treatment crucial to preserve renal function. Lung hemorrhage (DAH) can be life-threatening."
+  },
+  {
+    "id": 245,
+    "chapter": 17,
+    "front": "What is rhabdomyolysis and how does it cause AKI?",
+    "back": "Muscle breakdown releases myoglobin → tubular toxicity (direct tubular injury, cast formation, vasoconstriction). CK >1000 U/L. Treat: aggressive IV fluids to maintain urine output >200 mL/h, alkalinize urine (NaHCO3) if myoglobinuria."
+  },
+  {
+    "id": 246,
+    "chapter": 18,
+    "front": "How is CKD staged by KDIGO?",
+    "back": "By GFR: G1 ≥90, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 <15 mL/min/1.73m². Combined with albuminuria staging A1/A2/A3. G1–G2 requires kidney damage (proteinuria/hematuria); GFR alone insufficient for G1–G2."
+  },
+  {
+    "id": 247,
+    "chapter": 18,
+    "front": "What are the metabolic complications of CKD?",
+    "back": "Anemia (reduced EPO), secondary hyperparathyroidism (low Ca, high PO4, low vitamin D → elevated PTH), metabolic acidosis (reduced NH3 excretion), hyperkalemia, hyperphosphatemia, volume overload, uremic syndrome."
+  },
+  {
+    "id": 248,
+    "chapter": 18,
+    "front": "What drug class most consistently slows CKD progression?",
+    "back": "ACE inhibitors and ARBs (RAAS blockade) — reduce intraglomerular pressure and proteinuria. CREDENCE and DAPA-CKD trials show SGLT2 inhibitors (canagliflozin, dapagliflozin) further slow progression in CKD with or without T2DM."
+  },
+  {
+    "id": 249,
+    "chapter": 18,
+    "front": "What is the target hemoglobin in CKD anemia treatment?",
+    "back": "ESA (erythropoiesis-stimulating agents: epoetin alfa, darbepoetin) target Hgb 10–12 g/dL — TREAT trial showed targeting >13 g/dL increases stroke risk. Iron supplementation required (ferritin >100, TSAT >20% before ESA)."
+  },
+  {
+    "id": 250,
+    "chapter": 18,
+    "front": "What is renal osteodystrophy in CKD?",
+    "back": "CKD-MBD: elevated PTH (secondary hyperparathyroidism), low 1,25-OH vitamin D, hyperphosphatemia, bone disease (osteitis fibrosa cystica), vascular calcification. Treat: phosphate binders, vitamin D analogues, cinacalcet."
+  },
+  {
+    "id": 251,
+    "chapter": 18,
+    "front": "When is dialysis initiated in CKD?",
+    "back": "eGFR 5–10 mL/min or uremic symptoms: pericarditis, encephalopathy, refractory hyperkalemia/acidosis/volume overload, nausea/vomiting preventing adequate nutrition, bleeding diathesis."
+  },
+  {
+    "id": 252,
+    "chapter": 18,
+    "front": "What is the difference between hemodialysis and peritoneal dialysis?",
+    "back": "HD: intermittent (3×/week), machine-based, vascular access (fistula/graft/catheter), efficient clearance. PD: continuous (home-based), peritoneum as dialysis membrane, catheter in abdomen, preserves residual renal function better."
+  },
+  {
+    "id": 253,
+    "chapter": 18,
+    "front": "What is nephrotic syndrome and its 4 features?",
+    "back": "1) Proteinuria >3.5 g/day, 2) Hypoalbuminemia <3.5 g/dL, 3) Edema, 4) Hyperlipidemia + lipiduria. Causes: FSGS (adults), minimal change disease (children), membranous nephropathy, diabetic nephropathy, amyloidosis."
+  },
+  {
+    "id": 254,
+    "chapter": 18,
+    "front": "What is membranous nephropathy and its antibody marker?",
+    "back": "Most common nephrotic syndrome in non-diabetic adults. Anti-PLA2R antibody in 70% of primary cases — used for diagnosis, monitoring treatment response. Treatment: conservative initially; rituximab for high-risk or progressive disease."
+  },
+  {
+    "id": 255,
+    "chapter": 18,
+    "front": "What is IgA nephropathy (Berger disease)?",
+    "back": "Most common GN worldwide. IgA deposits in mesangium → hematuria (often synpharyngitic — concurrent with URTI, 'synpharyngitic hematuria'). Slow progression to CKD. Treat: RAAS blockade, fish oil; sparsentan/SGLT2i in progressive disease."
+  },
+  {
+    "id": 256,
+    "chapter": 19,
+    "front": "What is the dexamethasone suppression test and what it diagnoses?",
+    "back": "Low-dose (1 mg overnight): screens for Cushing syndrome — normal cortisol suppresses to <1.8 μg/dL. High-dose (8 mg): distinguishes pituitary Cushing (suppresses) from ectopic ACTH/adrenal tumor (does not suppress)."
+  },
+  {
+    "id": 257,
+    "chapter": 19,
+    "front": "What is the clinical triad of Cushing syndrome?",
+    "back": "Central obesity (buffalo hump, moon face), proximal muscle weakness, purple striae >1cm. Also: HTN, hyperglycemia, osteoporosis, easy bruising, hypokalemia, psychological changes."
+  },
+  {
+    "id": 258,
+    "chapter": 19,
+    "front": "What is Addison disease and its hallmark finding?",
+    "back": "Primary adrenal insufficiency — destruction of adrenal cortex (autoimmune #1, TB). Hallmark: hyperpigmentation (elevated ACTH stimulates melanocytes). Other findings: hyponatremia, hyperkalemia, hypotension, hypoglycemia, eosinophilia."
+  },
+  {
+    "id": 259,
+    "chapter": 19,
+    "front": "What are the TFT patterns in primary hypothyroidism vs. central hypothyroidism?",
+    "back": "Primary hypothyroid: high TSH, low free T4. Secondary/central (pituitary dysfunction): low or inappropriately normal TSH + low free T4. Subclinical hypothyroid: high TSH with normal free T4."
+  },
+  {
+    "id": 260,
+    "chapter": 19,
+    "front": "What is Graves disease and its pathophysiology?",
+    "back": "TSH receptor stimulating antibodies (TRAb/TSI) → thyroid hyperfunction. Triad: hyperthyroidism + diffuse goiter + ophthalmopathy (proptosis/exophthalmos). Dermopathy (pretibial myxedema) in some. Treat: thionamides, radioiodine, or surgery."
+  },
+  {
+    "id": 261,
+    "chapter": 19,
+    "front": "What is thyroid storm and its treatment?",
+    "back": "Life-threatening thyroid hyperfunction (fever, tachycardia, AMS, diarrhea). Burch-Wartofsky score ≥45 = thyroid storm. Treat: PTU (blocks synthesis + conversion), beta-blockers (propranolol), steroids (dexamethasone), iodine (after PTU), supportive care."
+  },
+  {
+    "id": 262,
+    "chapter": 19,
+    "front": "What is the pituitary tumor that causes acromegaly?",
+    "back": "GH-secreting pituitary adenoma → excess IGF-1 (somatomedin C). Features: acral enlargement, coarse facial features, macroglossia, carpal tunnel, colon polyps, hypertension, DM. Diagnose: elevated IGF-1 + failure of GH suppression with OGTT."
+  },
+  {
+    "id": 263,
+    "chapter": 19,
+    "front": "What is multiple endocrine neoplasia (MEN) Type 1?",
+    "back": "3 P's: Pituitary (prolactinoma most common), Parathyroid (hyperparathyroidism — most common MEN1 feature), Pancreas (gastrinoma, insulinoma, VIPoma). Autosomal dominant, MEN1 gene (menin tumor suppressor)."
+  },
+  {
+    "id": 264,
+    "chapter": 19,
+    "front": "What is MEN Type 2A?",
+    "back": "MTC (medullary thyroid cancer — RET proto-oncogene mutation), Pheochromocytoma, Parathyroid hyperplasia. Always screen for pheo BEFORE thyroid surgery. Prophylactic thyroidectomy in RET mutation carriers."
+  },
+  {
+    "id": 265,
+    "chapter": 19,
+    "front": "What is central DI and how is it diagnosed?",
+    "back": "ADH deficiency from pituitary/hypothalamic lesion. Presents: polyuria (>3L/day), polydipsia, hypernatremia. Water deprivation test → urine osmolality fails to concentrate → give desmopressin → urine concentrates in central DI (not nephrogenic)."
+  },
+  {
+    "id": 266,
+    "chapter": 19,
+    "front": "What is a prolactinoma and its management?",
+    "back": "Most common functional pituitary tumor. Prolactin excess: galactorrhea, amenorrhea, infertility (women); hypogonadism, ED (men). Treatment: dopamine agonists (cabergoline preferred, bromocriptine) — normalizes prolactin and shrinks tumor. Surgery for drug resistance."
+  },
+  {
+    "id": 267,
+    "chapter": 19,
+    "front": "What is the ACTH stimulation test used for?",
+    "back": "Diagnoses primary adrenal insufficiency (Addison). Give synthetic ACTH (cosyntropin 250 μg IV) → measure cortisol at 0, 30, 60 min. Normal: peak cortisol >18 μg/dL. Impaired rise = adrenal insufficiency."
+  },
+  {
+    "id": 268,
+    "chapter": 19,
+    "front": "What are the causes of hypercalcemia (CHAPPS)?",
+    "back": "Cancer (PTHrP), Hyperparathyroidism (PTH elevated, most common in outpatient), Addison, Paget, Prolonged immobilization, Sarcoidosis (excess vitamin D from granulomas), also thiazides, Vitamin D/A toxicity, milk-alkali."
+  },
+  {
+    "id": 269,
+    "chapter": 19,
+    "front": "What is ACTH-independent Cushing syndrome?",
+    "back": "Adrenal adenoma or carcinoma produces excess cortisol autonomously → suppresses ACTH. Labs: elevated cortisol + low ACTH (<5 pg/mL). CT adrenal shows adrenal mass. Treat with surgical resection."
+  },
+  {
+    "id": 270,
+    "chapter": 19,
+    "front": "What is the treatment for hypothyroid myxedema coma?",
+    "back": "Life-threatening hypothyroid decompensation. IV levothyroxine (T4) 300–500 μg loading, then 50–100 μg daily. Add T3 (liothyronine) for faster effect. Stress-dose steroids (hydrocortisone 100 mg q8h) to cover potential concurrent adrenal insufficiency. ICU care, rewarming."
+  },
+  {
+    "id": 271,
+    "chapter": 20,
+    "front": "What are the ADA diagnostic criteria for type 2 diabetes?",
+    "back": "Fasting glucose ≥126 mg/dL, OR 2-hour glucose ≥200 mg/dL on OGTT, OR HbA1c ≥6.5%, OR random glucose ≥200 with symptoms. Requires confirmation on two separate occasions unless symptomatic or random glucose ≥200."
+  },
+  {
+    "id": 272,
+    "chapter": 20,
+    "front": "What is the mechanism of metformin?",
+    "back": "Activates AMPK → inhibits hepatic gluconeogenesis (primary), improves insulin sensitivity, reduces intestinal glucose absorption. Lowers HbA1c 1–1.5%. Does NOT cause hypoglycemia. First-line agent for T2DM."
+  },
+  {
+    "id": 273,
+    "chapter": 20,
+    "front": "What are the cardiovascular benefits of GLP-1 agonists?",
+    "back": "LEADER (liraglutide), SUSTAIN-6 (semaglutide), REWIND (dulaglutide) — all showed reduction in MACE (CV death, MI, stroke) in T2DM patients with established CV disease. Also promote weight loss."
+  },
+  {
+    "id": 274,
+    "chapter": 20,
+    "front": "What are the renal and cardiovascular benefits of SGLT2 inhibitors?",
+    "back": "CREDENCE (canagliflozin), DAPA-CKD (dapagliflozin), EMPA-KIDNEY (empagliflozin) — reduce CKD progression and CV death. Mechanism: glycosuria, osmotic diuresis, reduced intraglomerular pressure, metabolic and hemodynamic effects."
+  },
+  {
+    "id": 275,
+    "chapter": 20,
+    "front": "What is diabetic ketoacidosis (DKA) and its diagnostic criteria?",
+    "back": "Glucose >250, pH <7.3 or HCO3 <15, ketonemia/ketonuria. Triad: hyperglycemia + anion-gap metabolic acidosis + ketosis. Precipitants: infection, missed insulin, new T1DM. Treat: insulin infusion, IV fluids, K replacement."
+  },
+  {
+    "id": 276,
+    "chapter": 20,
+    "front": "What is hyperosmolar hyperglycemic state (HHS)?",
+    "back": "Serum glucose >600, osmolality >320 mOsm/kg, minimal ketonemia, pH >7.3. Occurs in T2DM. Severe dehydration. Treatment: aggressive IV fluids (primary), insulin (lower rate than DKA), identify precipitant."
+  },
+  {
+    "id": 277,
+    "chapter": 20,
+    "front": "What is the Somogyi effect?",
+    "back": "Rebound hyperglycemia after nocturnal hypoglycemia → counter-regulatory hormones elevate morning blood glucose. Distinguished from Dawn phenomenon (physiologic morning hyperglycemia from GH/cortisol without preceding hypoglycemia) by checking 3 AM glucose."
+  },
+  {
+    "id": 278,
+    "chapter": 20,
+    "front": "What is the HbA1c target for most patients with T2DM?",
+    "back": "General target: <7%. Less stringent (<8%) for elderly, limited life expectancy, frequent hypoglycemia, severe comorbidities. More stringent (<6.5%) for young patients with long life expectancy if achievable without significant hypoglycemia."
+  },
+  {
+    "id": 279,
+    "chapter": 20,
+    "front": "What is the mechanism of DPP-4 inhibitors?",
+    "back": "Inhibit dipeptidyl peptidase-4, which degrades GLP-1 and GIP → increased incretin effect → glucose-dependent insulin release + reduced glucagon. Well-tolerated; modest HbA1c reduction (0.5–1%). Neutral cardiac effect (possible heart failure risk with saxagliptin)."
+  },
+  {
+    "id": 280,
+    "chapter": 20,
+    "front": "What are the microvascular complications of diabetes?",
+    "back": "Retinopathy (leading cause of blindness in adults), nephropathy (leading cause of ESRD), neuropathy (peripheral: glove-stocking sensory loss; autonomic: orthostatic hypotension, gastroparesis, erectile dysfunction, neurogenic bladder)."
+  },
+  {
+    "id": 281,
+    "chapter": 20,
+    "front": "What is the role of insulin in T2DM management?",
+    "back": "Added when oral agents insufficient to reach HbA1c goal (usually >9% or symptomatic hyperglycemia). Start with basal insulin (glargine or detemir) at bedtime. Titrate every 3 days. Add prandial insulin if fasting is controlled but postprandial glucose elevated."
+  },
+  {
+    "id": 282,
+    "chapter": 20,
+    "front": "What is diabetic gastroparesis and its treatment?",
+    "back": "Delayed gastric emptying due to autonomic neuropathy. Symptoms: nausea, vomiting, early satiety, postprandial hypoglycemia. Diagnosis: nuclear medicine gastric emptying study. Treat: metoclopramide (short-term), erythromycin, small frequent meals."
+  },
+  {
+    "id": 283,
+    "chapter": 20,
+    "front": "What is the Charcot foot?",
+    "back": "Neuropathic osteoarthropathy — progressive destruction of foot bones/joints due to severe peripheral neuropathy. Presents with warm, swollen foot, often confused with osteomyelitis. Treat: total contact casting to offload pressure, avoid weight-bearing."
+  },
+  {
+    "id": 284,
+    "chapter": 20,
+    "front": "What is latent autoimmune diabetes of adults (LADA)?",
+    "back": "Type 1.5 diabetes — autoimmune (positive anti-GAD antibodies) but slow onset in adults (>30 years). Initially may respond to oral agents but eventually requires insulin. Distinguished from T2DM by positive autoantibodies and C-peptide measurement."
+  },
+  {
+    "id": 285,
+    "chapter": 20,
+    "front": "What is the target blood pressure in patients with diabetes?",
+    "back": "ADA 2025: SBP <130 mmHg, DBP <80 mmHg for most patients with DM. ACE inhibitors or ARBs preferred — provide additional nephroprotection. More stringent BP control slows DKD progression."
+  },
+  {
+    "id": 286,
+    "chapter": 21,
+    "front": "What are the ATP III criteria for metabolic syndrome?",
+    "back": "≥3 of 5: waist circumference >40in (men) />35in (women), TG ≥150, HDL <40 (men) /<50 (women), BP ≥130/85, fasting glucose ≥100 mg/dL. Associated with insulin resistance and increased CV risk."
+  },
+  {
+    "id": 287,
+    "chapter": 21,
+    "front": "What is the mechanism of statins?",
+    "back": "HMG-CoA reductase inhibitors — block rate-limiting step of cholesterol synthesis in hepatocytes → upregulate LDL receptors → increased LDL clearance from blood. Most effective LDL-lowering class (20–60% reduction)."
+  },
+  {
+    "id": 288,
+    "chapter": 21,
+    "front": "What is a PCSK9 inhibitor and when is it indicated?",
+    "back": "Evolocumab, alirocumab — monoclonal antibodies that inhibit PCSK9, preventing LDL receptor degradation → more LDL clearance. Indicated for ASCVD + LDL still >70 mg/dL despite maximally tolerated statin ± ezetimibe. Reduce MACE by 15–20%."
+  },
+  {
+    "id": 289,
+    "chapter": 21,
+    "front": "What is familial hypercholesterolemia (FH) and its LDL threshold?",
+    "back": "Autosomal dominant LDL receptor defect. Heterozygous FH: LDL 200–400 mg/dL; homozygous FH: LDL >400 mg/dL. Corneal arcus, tendon xanthomas, xanthelasma. Early ASCVD. Treat: high-intensity statin + PCSK9 inhibitor ± apheresis."
+  },
+  {
+    "id": 290,
+    "chapter": 21,
+    "front": "What is the BMI classification of obesity and indication for bariatric surgery?",
+    "back": "Class I: 30–34.9, Class II: 35–39.9, Class III (severe): ≥40. Bariatric surgery: BMI ≥40 OR BMI ≥35 with obesity-related comorbidity (DM, HTN, sleep apnea, NAFLD). Roux-en-Y gastric bypass or sleeve gastrectomy."
+  },
+  {
+    "id": 291,
+    "chapter": 21,
+    "front": "What are the GLP-1 agonists approved for weight loss?",
+    "back": "Semaglutide (Wegovy) 2.4 mg weekly — STEP trials: 15–17% weight loss. Tirzepatide (Zepbound) — dual GIP/GLP-1 agonist, ~20% weight loss (SURMOUNT trials). Also liraglutide (Saxenda). Mechanism: satiety, reduced gastric emptying, hypothalamic effects."
+  },
+  {
+    "id": 292,
+    "chapter": 21,
+    "front": "What is hypertriglyceridemia and its risk?",
+    "back": "TG >500 mg/dL: risk of acute pancreatitis. TG >150: associated with CVD. Causes: DM, alcohol, hypothyroidism, CKD, familial hypertriglyceridemia, medications (steroids, beta-blockers, estrogen, antipsychotics). Treat: fibrates, omega-3 FA, nicotinic acid."
+  },
+  {
+    "id": 293,
+    "chapter": 21,
+    "front": "What is the role of ezetimibe in dyslipidemia?",
+    "back": "Inhibits NPC1L1 cholesterol transporter in small intestine → reduces intestinal cholesterol absorption. Lowers LDL 15–20%. IMPROVE-IT trial: added to statin after ACS → modest additional CV event reduction. Useful in statin-intolerant patients."
+  },
+  {
+    "id": 294,
+    "chapter": 21,
+    "front": "What is non-alcoholic steatohepatitis (NASH) and its relationship to metabolic syndrome?",
+    "back": "NASH is the hepatic manifestation of metabolic syndrome — fatty liver + inflammation + fibrosis. Progressive to cirrhosis in 10–15%. Resmetirom (thyroid hormone receptor beta agonist) — first approved drug for NASH (2024)."
+  },
+  {
+    "id": 295,
+    "chapter": 21,
+    "front": "What is obstructive sleep apnea (OSA) and its metabolic consequences?",
+    "back": "Repetitive upper airway collapse during sleep → apnea episodes → hypoxemia, cortisol/sympathetic surges. Consequences: HTN (resistant), DM, dyslipidemia, CV events, depression. Treat: CPAP reduces BP 2–4 mmHg, improves glucose control."
+  },
+  {
+    "id": 296,
+    "chapter": 21,
+    "front": "What is Tangier disease?",
+    "back": "Rare autosomal recessive HDL deficiency (ABCA1 mutation). Virtually absent HDL (<10 mg/dL), enlarged orange-yellow tonsils, corneal opacities, peripheral neuropathy. HDL removes cholesterol from peripheral tissues; deficiency → cholesterol accumulation."
+  },
+  {
+    "id": 297,
+    "chapter": 21,
+    "front": "What is the atherogenic dyslipidemia triad?",
+    "back": "Elevated TG + low HDL + small dense LDL particles — associated with insulin resistance/metabolic syndrome. Small dense LDL is more atherogenic than large LDL (penetrates endothelium more easily, more susceptible to oxidation)."
+  },
+  {
+    "id": 298,
+    "chapter": 21,
+    "front": "What is the role of bile acid sequestrants in dyslipidemia?",
+    "back": "Cholestyramine, colesevelam — bind bile acids in gut → prevent enterohepatic recirculation → liver upregulates LDL receptors to produce bile acids → reduced LDL (~15%). GI side effects (constipation), may increase TG; colesevelam also lowers glucose."
+  },
+  {
+    "id": 299,
+    "chapter": 21,
+    "front": "What is pseudohypertriglyceridemia?",
+    "back": "Spuriously elevated TG from IV lipid emulsions, highly turbid/lipemic plasma specimens. Confirm timing of blood draw (fasting specimen required for accurate TG — non-fasting TG can be 200 mg/dL higher than fasting levels)."
+  },
+  {
+    "id": 300,
+    "chapter": 21,
+    "front": "What is hyperuricemia in metabolic syndrome?",
+    "back": "Elevated uric acid associated with insulin resistance, obesity, hypertriglyceridemia, CKD. Insulin reduces uric acid excretion at proximal tubule. Gout risk. Allopurinol or febuxostat for urate-lowering therapy; treat underlying metabolic syndrome."
+  },
+  {
+    "id": 301,
+    "chapter": 22,
+    "front": "What is the MCV classification of anemia?",
+    "back": "Microcytic (<80 fL): iron deficiency, thalassemia, sideroblastic, ACD. Normocytic (80–100 fL): ACD, hemolysis, blood loss, aplastic anemia, CKD. Macrocytic (>100 fL): B12/folate deficiency, liver disease, hypothyroidism, medications (MTX, hydroxyurea)."
+  },
+  {
+    "id": 302,
+    "chapter": 22,
+    "front": "What distinguishes iron deficiency anemia (IDA) from anemia of chronic disease (ACD)?",
+    "back": "IDA: low ferritin (<30), low serum iron, high TIBC, low transferrin saturation. ACD: normal/high ferritin (acute phase reactant), low serum iron, low/normal TIBC, low Tsat. Both microcytic, but ferritin is the key differentiator."
+  },
+  {
+    "id": 303,
+    "chapter": 22,
+    "front": "What is the peripheral blood smear finding in hereditary spherocytosis?",
+    "back": "Spherocytes (round, hyperchromic RBCs without central pallor). MCHC elevated >36 g/dL. Caused by spectrin/ankyrin mutation → sphere-shaped fragile RBCs → extravascular hemolysis. Osmotic fragility test positive. Splenomegaly. Treat with splenectomy for severe cases."
+  },
+  {
+    "id": 304,
+    "chapter": 22,
+    "front": "What is the direct Coombs test and what does a positive result indicate?",
+    "back": "Direct Coombs (direct antiglobulin test, DAT): detects antibody or complement on RBC surface. Positive in autoimmune hemolytic anemia (AIHA), drug-induced hemolysis, hemolytic transfusion reactions, HDN. Indirect Coombs: detects antibodies in serum."
+  },
+  {
+    "id": 305,
+    "chapter": 22,
+    "front": "What is sickle cell anemia and the mechanism of sickling?",
+    "back": "HbS (Glu→Val substitution at β-chain position 6) polymerizes under low O2 → rigid sickle-shaped RBCs → vaso-occlusion, hemolysis. Triggers: dehydration, hypoxia, infection, acidosis, cold. HbF (fetal Hgb) inhibits sickling."
+  },
+  {
+    "id": 306,
+    "chapter": 22,
+    "front": "What is the treatment for sickle cell pain crisis?",
+    "back": "IV fluids (hydration), analgesics (IV opioids, NSAIDs), supplemental O2 if hypoxic, incentive spirometry to prevent ACS. Hydroxyurea (increases HbF) reduces crisis frequency. Voxelotor, crizanlizumab — newer disease-modifying agents."
+  },
+  {
+    "id": 307,
+    "chapter": 22,
+    "front": "What are the laboratory findings in megaloblastic anemia?",
+    "back": "Macrocytosis (MCV >100), hypersegmented neutrophils (≥5 lobes in ≥5% or any cell with ≥6 lobes), oval macrocytes, anemia. Low B12 (<200 pg/mL) or low RBC folate, elevated homocysteine (both), elevated methylmalonic acid (B12 only)."
+  },
+  {
+    "id": 308,
+    "chapter": 22,
+    "front": "What is pernicious anemia and its mechanism?",
+    "back": "Autoimmune destruction of gastric parietal cells → loss of intrinsic factor (IF) → impaired B12 absorption in terminal ileum. Anti-parietal cell antibodies (>90%), anti-IF antibodies (specific). Treat: IM B12 (cyanocobalamin) monthly, or high-dose oral B12."
+  },
+  {
+    "id": 309,
+    "chapter": 22,
+    "front": "What is aplastic anemia and its treatment?",
+    "back": "Pancytopenia from bone marrow failure (destruction of hematopoietic stem cells). Causes: idiopathic (autoimmune, most common), drugs, viruses (EBV, parvovirus B19), PNH, Fanconi anemia. Treat: allogeneic BMT (young), ATG + cyclosporine (older/no donor)."
+  },
+  {
+    "id": 310,
+    "chapter": 22,
+    "front": "What is polycythemia vera and its diagnostic criteria?",
+    "back": "Myeloproliferative neoplasm with JAK2 V617F mutation (>95%). Elevated Hgb/Hct, splenomegaly, thrombosis risk. WHO criteria: elevated RBC mass (Hgb >16.5 men, >16 women) + hypercellular BM + JAK2/CALR/MPL mutation. Treat: phlebotomy ± hydroxyurea, aspirin."
+  },
+  {
+    "id": 311,
+    "chapter": 22,
+    "front": "What is G6PD deficiency and its triggers?",
+    "back": "X-linked recessive — protects against malaria but causes oxidative hemolysis with oxidant stress. Triggers: fava beans, dapsone, primaquine, nitrofurantoin, infection. Heinz bodies (oxidized Hgb) + bite cells on smear. Avoid triggers; no specific treatment."
+  },
+  {
+    "id": 312,
+    "chapter": 22,
+    "front": "What is paroxysmal nocturnal hemoglobinuria (PNH)?",
+    "back": "Acquired clonal mutation in PIG-A gene → loss of GPI-anchored proteins (CD55, CD59) on RBC surface → complement-mediated hemolysis. Presents: hemolytic anemia, thrombosis (unusual sites — Budd-Chiari, cerebral veins), cytopenias. Diagnose: flow cytometry. Treat: eculizumab."
+  },
+  {
+    "id": 313,
+    "chapter": 23,
+    "front": "What is the difference between PT/INR and aPTT?",
+    "back": "PT/INR: extrinsic + common pathway — factors I, II, V, VII, X. Prolonged by warfarin, liver disease, factor VII deficiency, DIC. aPTT: intrinsic + common pathway — all factors except VII. Prolonged by heparin, hemophilia (VIII, IX, XI), lupus anticoagulant."
+  },
+  {
+    "id": 314,
+    "chapter": 23,
+    "front": "What is hemophilia A and B?",
+    "back": "Hemophilia A: Factor VIII deficiency (X-linked recessive). Hemophilia B: Factor IX deficiency (Christmas disease). Both: hemarthroses, deep tissue bleeding, prolonged aPTT with normal PT. Treat: factor VIII/IX concentrates, DDAVP for mild hemophilia A (raises VIII levels)."
+  },
+  {
+    "id": 315,
+    "chapter": 23,
+    "front": "What is von Willebrand disease (vWD)?",
+    "back": "Most common inherited bleeding disorder. vWF deficiency/dysfunction → impaired platelet adhesion + reduced FVIII (vWF carrier). Presents: mucocutaneous bleeding (gums, nosebleeds, menorrhagia). Diagnose: low vWF:Ag + ristocetin cofactor activity. Treat: DDAVP or vWF concentrate."
+  },
+  {
+    "id": 316,
+    "chapter": 23,
+    "front": "What is DIC and its treatment?",
+    "back": "Disseminated intravascular coagulation: simultaneous pathological activation of clotting and fibrinolysis. Labs: low platelets, prolonged PT/aPTT, low fibrinogen, elevated D-dimer. Treat underlying cause; support with FFP, cryoprecipitate, platelets."
+  },
+  {
+    "id": 317,
+    "chapter": 23,
+    "front": "What is the mechanism of heparin-induced thrombocytopenia (HIT)?",
+    "back": "Antibodies against heparin-PF4 complex → platelet activation → thrombocytopenia + paradoxical thrombosis (HITT). 4T score (Thrombocytopenia, Timing, Thrombosis, other causes). Treatment: stop ALL heparin, start non-heparin anticoagulant (argatroban, fondaparinux, bivalirudin)."
+  },
+  {
+    "id": 318,
+    "chapter": 23,
+    "front": "What is the lupus anticoagulant (LA) paradox?",
+    "back": "In vitro: prolonged aPTT (anticardiolipin antibodies interfere with phospholipid-dependent clotting tests). In vivo: THROMBOPHILIC (promotes clotting). Part of antiphospholipid syndrome (APS): recurrent thrombosis, pregnancy losses, positive LA/aCL/anti-β2GPI antibodies."
+  },
+  {
+    "id": 319,
+    "chapter": 23,
+    "front": "What is factor V Leiden and its consequence?",
+    "back": "Mutation in Factor V (Arg506→Gln) — makes Factor Va resistant to inactivation by activated protein C. Most common inherited thrombophilia in Caucasians (~5%). Increased VTE risk (3–7× heterozygous, 80× homozygous). Treat VTE as usual; consider anticoagulation for high-risk situations."
+  },
+  {
+    "id": 320,
+    "chapter": 23,
+    "front": "What are the indications for indefinite anticoagulation after VTE?",
+    "back": "Unprovoked proximal DVT or PE, recurrent VTE, APS, active malignancy, antithrombin deficiency. Provoked VTE (surgery, immobilization): 3 months only. Use DOACs (rivaroxaban, apixaban) over warfarin for VTE treatment."
+  },
+  {
+    "id": 321,
+    "chapter": 23,
+    "front": "What is thrombotic thrombocytopenic purpura (TTP)?",
+    "back": "ADAMTS13 deficiency (autoimmune or inherited) → uncleaved vWF multimers → platelet microthrombi. Pentad: fever, microangiopathic hemolytic anemia (MAHA), thrombocytopenia, renal failure, neurological changes. Treat: emergent plasma exchange (TPE); do NOT give platelets (worsens). Rituximab for refractory cases."
+  },
+  {
+    "id": 322,
+    "chapter": 23,
+    "front": "What is warfarin's mechanism and monitoring?",
+    "back": "Vitamin K epoxide reductase inhibitor → depletes vitamin K-dependent factors (II, VII, IX, X) + protein C and S. Onset 3–5 days (factor VII shortest half-life, first to fall). Monitored by INR; goal 2–3 for most VTE/AF; 2.5–3.5 for mechanical mitral valve."
+  },
+  {
+    "id": 323,
+    "chapter": 23,
+    "front": "What is the antidote for direct oral anticoagulants (DOACs)?",
+    "back": "Dabigatran (direct thrombin inhibitor): idarucizumab (Praxbind). Factor Xa inhibitors (rivaroxaban, apixaban, edoxaban): andexanet alfa (Andexxa). 4-factor PCC (Kcentra) as alternative for Xa inhibitors. For warfarin: vitamin K + 4F-PCC."
+  },
+  {
+    "id": 324,
+    "chapter": 23,
+    "front": "What are the inherited thrombophilias to test after a first VTE?",
+    "back": "Factor V Leiden, prothrombin G20210A mutation, antithrombin III deficiency, protein C deficiency, protein S deficiency, MTHFR (controversial). Test 3 months after acute VTE and after stopping anticoagulation (affects protein C/S testing)."
+  },
+  {
+    "id": 325,
+    "chapter": 24,
+    "front": "What is the Warburg effect?",
+    "back": "Cancer cells preferentially use aerobic glycolysis (lactic acid fermentation) even in the presence of oxygen — produces less ATP per glucose but provides biosynthetic intermediates for rapid cell growth. Basis for FDG-PET scanning (tumors are hypermetabolic)."
+  },
+  {
+    "id": 326,
+    "chapter": 24,
+    "front": "What are the hallmarks of cancer (Hanahan and Weinberg)?",
+    "back": "Sustaining proliferative signaling, evading growth suppressors, resisting cell death, enabling replicative immortality, inducing angiogenesis, activating invasion/metastasis, reprogramming energy metabolism, avoiding immune destruction, tumor-promoting inflammation, genome instability."
+  },
+  {
+    "id": 327,
+    "chapter": 24,
+    "front": "What is the mechanism of immune checkpoint inhibitors (ICI)?",
+    "back": "Block CTLA-4 (ipilimumab) or PD-1/PD-L1 (pembrolizumab, nivolumab, atezolizumab) — remove brakes on T-cell anti-tumor immunity. Used in melanoma, NSCLC, bladder, renal, colorectal (MSI-H), cervical cancer and many others."
+  },
+  {
+    "id": 328,
+    "chapter": 24,
+    "front": "What is PD-L1 expression and microsatellite instability (MSI) used for in oncology?",
+    "back": "PD-L1 expression: predicts response to anti-PD-1/PD-L1 therapy (pembrolizumab) in NSCLC and others. MSI-H (high microsatellite instability): pembrolizumab approved tumor-agnostic for MSI-H tumors — first tissue-agnostic oncology approval by FDA (2017)."
+  },
+  {
+    "id": 329,
+    "chapter": 24,
+    "front": "What is the difference between tumor suppressor genes and proto-oncogenes?",
+    "back": "Proto-oncogenes (e.g., RAS, MYC, HER2): normally promote cell growth; gain-of-function mutations → oncogenes → uncontrolled proliferation. Tumor suppressor genes (e.g., TP53, RB1, BRCA1/2): normally inhibit cell cycle; loss-of-function mutations → unchecked growth (two-hit hypothesis)."
+  },
+  {
+    "id": 330,
+    "chapter": 24,
+    "front": "What is tumor lysis syndrome (TLS)?",
+    "back": "Massive cell lysis releasing K, PO4, uric acid, nucleic acids. Lab TLS: hyperuricemia, hyperkalemia, hyperphosphatemia, hypocalcemia. Clinical TLS: renal failure, arrhythmia, seizures. Prophylaxis: allopurinol/rasburicase, aggressive IV hydration. High risk: aggressive hematologic malignancies (Burkitt, ALL)."
+  },
+  {
+    "id": 331,
+    "chapter": 24,
+    "front": "What is the difference between neoadjuvant and adjuvant chemotherapy?",
+    "back": "Neoadjuvant: given BEFORE surgery — shrinks tumor, assesses response, may allow organ preservation. Adjuvant: given AFTER surgery — eliminates micrometastases, reduces recurrence risk (improves disease-free survival)."
+  },
+  {
+    "id": 332,
+    "chapter": 24,
+    "front": "What is febrile neutropenia and its initial management?",
+    "back": "Fever ≥38.3°C or ≥38°C sustained for 1h, with ANC <500 cells/μL. Medical emergency. Initial: anti-pseudomonal beta-lactam (cefepime, piperacillin-tazobactam, meropenem) IV within 1 hour. Risk stratify (MASCC score) for outpatient vs. inpatient management."
+  },
+  {
+    "id": 333,
+    "chapter": 24,
+    "front": "What is the role of BRCA1/2 mutations in cancer risk?",
+    "back": "BRCA1: lifetime breast cancer risk ~65–72%, ovarian ~39–46%. BRCA2: breast ~45–69%, ovarian ~11–17%, also pancreatic and prostate cancer. PARP inhibitors (olaparib, rucaparib, niraparib) exploit BRCA-deficient HR-deficient tumors via synthetic lethality."
+  },
+  {
+    "id": 334,
+    "chapter": 24,
+    "front": "What is carboplatin dosing based on and why?",
+    "back": "Carboplatin is dosed by AUC (area under curve) using Calvert formula: dose = AUC × (GFR + 25). Renally cleared — dose must be adjusted for CrCl/GFR to avoid excess toxicity (thrombocytopenia) or under-dosing."
+  },
+  {
+    "id": 335,
+    "chapter": 24,
+    "front": "What are the common immune-related adverse events (irAEs) of checkpoint inhibitors?",
+    "back": "Colitis (diarrhea), pneumonitis, hepatitis, endocrinopathies (thyroiditis, hypophysitis, adrenal insufficiency, DM), dermatitis, myocarditis (rare, life-threatening). Treat with high-dose steroids; severe cases require immunosuppression; permanent organ damage possible."
+  },
+  {
+    "id": 336,
+    "chapter": 24,
+    "front": "What is the ECOG performance status scale?",
+    "back": "0: Fully active. 1: Restricted in strenuous activity, ambulatory. 2: Ambulatory >50% of waking hours, self-care. 3: Limited self-care, >50% waking hours in bed. 4: Completely disabled, no self-care. PS 0–2 generally eligible for chemotherapy."
+  },
+  {
+    "id": 337,
+    "chapter": 25,
+    "front": "What is the time window for IV alteplase (tPA) in ischemic stroke?",
+    "back": "0–4.5 hours from symptom onset (or last known well time). ECASS-3 extended window to 4.5h. Excluded if: recent surgery, intracranial hemorrhage, severe hypertension, INR >1.7, prior stroke + DM, age >80 in extended window (original criteria)."
+  },
+  {
+    "id": 338,
+    "chapter": 25,
+    "front": "What is the time window for mechanical thrombectomy in stroke?",
+    "back": "Up to 24 hours from onset in select patients (DAWN and DEFUSE-3 trials) — based on imaging mismatch (penumbra vs. core). Large vessel occlusion (ICA, M1/M2 MCA): benefit up to 6–24h with favorable imaging profile."
+  },
+  {
+    "id": 339,
+    "chapter": 25,
+    "front": "What is the NIHSS (National Institutes of Health Stroke Scale)?",
+    "back": "11-item neurological exam scoring level of consciousness, gaze, visual fields, facial palsy, arm/leg motor, limb ataxia, sensory, language, dysarthria, extinction/inattention. Score 0–42; higher score = more severe stroke."
+  },
+  {
+    "id": 340,
+    "chapter": 25,
+    "front": "What are the contraindications to IV tPA in ischemic stroke?",
+    "back": "Absolute: intracranial hemorrhage, current significant bleeding, BP >185/110 (must control first), recent (3 months) head trauma/prior stroke/intracranial surgery, blood glucose <50, CT showing early ischemic changes >1/3 MCA territory."
+  },
+  {
+    "id": 341,
+    "chapter": 25,
+    "front": "What is a lacunar infarct and its common syndromes?",
+    "back": "Small vessel infarct in basal ganglia, thalamus, internal capsule, pons, cerebellum. Pure motor hemiplegia (posterior limb IC), pure sensory stroke (thalamus), ataxic hemiparesis (pons/IC), dysarthria-clumsy hand. Normal imaging initially; MRI best for detection."
+  },
+  {
+    "id": 342,
+    "chapter": 25,
+    "front": "What is the ABCD2 score for TIA and what does it predict?",
+    "back": "Predicts 2-day stroke risk after TIA. Age ≥60 (1), BP ≥140/90 (1), Clinical features: unilateral weakness (2)/speech disturbance (1), Duration ≥60 min (2)/10–59 min (1), Diabetes (1). Score ≥4 = high risk → hospitalize for rapid workup."
+  },
+  {
+    "id": 343,
+    "chapter": 25,
+    "front": "What is the blood pressure target in acute ischemic stroke before tPA?",
+    "back": "<185/110 mmHg before tPA administration, and maintain <180/105 for first 24h after tPA (to reduce hemorrhagic transformation risk). For those NOT receiving tPA: permissive hypertension up to 220/120 for first 24h (maintains penumbral perfusion)."
+  },
+  {
+    "id": 344,
+    "chapter": 25,
+    "front": "What is malignant MCA syndrome and its treatment?",
+    "back": "Massive MCA territory infarction with cerebral edema causing herniation. Mortality >80% without surgery. Decompressive hemicraniectomy within 48h in patients <60 years significantly reduces mortality (DESTINY trials) — survival with moderate disability."
+  },
+  {
+    "id": 345,
+    "chapter": 25,
+    "front": "What is the secondary prevention after cardioembolic stroke (AF)?",
+    "back": "Anticoagulation with DOAC (apixaban preferred — ARISTOTLE trial). Start 4–14 days after stroke (1–3 days for TIA) to balance early recurrence vs. hemorrhagic transformation risk. ASA+clopidogrel for non-cardioembolic TIA/minor stroke (POINT trial — 21 days only)."
+  },
+  {
+    "id": 346,
+    "chapter": 25,
+    "front": "What is the most common cause of hemorrhagic stroke in young adults?",
+    "back": "Arteriovenous malformation (AVM) — abnormal tangle of blood vessels with direct artery-vein connection. Presents with intracerebral hemorrhage, seizures, headache. Diagnose: CTA or conventional angiography. Treat: surgical resection, radiosurgery, or embolization."
+  },
+  {
+    "id": 347,
+    "chapter": 25,
+    "front": "What is the presentation of a posterior circulation (basilar artery) stroke?",
+    "back": "5 Ds: Diplopia, Dizziness (vertigo), Dysphagia, Dysarthria, Drop attacks. Also: ataxia, bilateral weakness, Horner syndrome, crossed findings (ipsilateral face, contralateral body). Basilar artery occlusion: locked-in syndrome, coma."
+  },
+  {
+    "id": 348,
+    "chapter": 25,
+    "front": "What is subarachnoid hemorrhage (SAH) and its classic headache?",
+    "back": "'Thunderclap headache' — sudden, maximal-at-onset ('worst headache of my life'). Most common cause: ruptured saccular (berry) aneurysm. CT non-contrast (first-line) — if negative, LP shows xanthochromia. Treat: secure aneurysm (coiling/clipping), nimodipine for vasospasm."
+  },
+  {
+    "id": 349,
+    "chapter": 26,
+    "front": "What is the clinical triad of Parkinson disease?",
+    "back": "Tremor (pill-rolling, resting, 4–6 Hz), Rigidity (cogwheel), Bradykinesia. Also: postural instability, micrographia, hypophonia, masked facies, festinating gait. Asymmetric onset. Dopaminergic neuron loss in substantia nigra."
+  },
+  {
+    "id": 350,
+    "chapter": 26,
+    "front": "What is the mechanism of levodopa/carbidopa?",
+    "back": "Levodopa: dopamine precursor crosses BBB → converted to dopamine in CNS. Carbidopa: peripheral DOPA decarboxylase inhibitor — prevents peripheral conversion (reduces nausea/vomiting), increases CNS bioavailability. Gold standard for Parkinson motor symptoms."
+  },
+  {
+    "id": 351,
+    "chapter": 26,
+    "front": "What is status epilepticus and its initial treatment?",
+    "back": "Continuous seizure ≥5 minutes OR ≥2 seizures without full recovery. Treatment: 1) Benzodiazepine (lorazepam IV or midazolam IM); 2) Phenytoin/fosphenytoin or levetiracetam IV; 3) Propofol/barbiturate infusion for refractory SE. Identify and treat precipitating cause."
+  },
+  {
+    "id": 352,
+    "chapter": 26,
+    "front": "What is the difference between partial (focal) and generalized seizures?",
+    "back": "Focal: arise from one hemisphere — focal without awareness (simple partial) or with impaired awareness (complex partial); may evolve to bilateral (secondary generalized). Generalized: involve both hemispheres from onset — absence, myoclonic, tonic-clonic, tonic, atonic."
+  },
+  {
+    "id": 353,
+    "chapter": 26,
+    "front": "What are the types of headache and their distinguishing features?",
+    "back": "Migraine: unilateral, throbbing, nausea/vomiting, photophobia/phonophobia, aura. Tension: bilateral, pressing/tightening, mild-moderate, no photophobia. Cluster: periorbital, excruciating, autonomic symptoms (lacrimation, rhinorrhea, ptosis), male-dominant, nocturnal circadian pattern."
+  },
+  {
+    "id": 354,
+    "chapter": 26,
+    "front": "What is the treatment for acute migraine?",
+    "back": "Mild-moderate: NSAIDs (ibuprofen, naproxen), acetaminophen. Moderate-severe: triptans (sumatriptan, rizatriptan — 5-HT1B/1D agonists) ± antiemetics. Gepants (rimegepant, ubrogepant) — CGRP antagonists, no vasoconstriction risk."
+  },
+  {
+    "id": 355,
+    "chapter": 26,
+    "front": "What is Guillain-Barré syndrome (GBS) and its treatment?",
+    "back": "Acute inflammatory demyelinating polyneuropathy — ascending weakness, areflexia, albuminocytologic dissociation on LP (high protein, normal cell count). Most commonly triggered by Campylobacter jejuni or viral infection. Treat: IVIG or plasmapheresis (equal efficacy). Monitor respiratory function."
+  },
+  {
+    "id": 356,
+    "chapter": 26,
+    "front": "What is multiple sclerosis (MS) and its diagnostic criteria?",
+    "back": "Demyelinating autoimmune disease of CNS. McDonald criteria: 2 attacks separated in time and space (different locations). Oligoclonal bands in CSF, elevated IgG index. MRI: periventricular, juxtacortical, infratentorial white matter lesions. VEP delayed."
+  },
+  {
+    "id": 357,
+    "chapter": 26,
+    "front": "What are the disease-modifying therapies (DMT) for MS?",
+    "back": "Low efficacy: interferons (IFN-β), glatiramer acetate. Moderate: dimethyl fumarate, teriflunomide. High efficacy: natalizumab (anti-VLA-4), alemtuzumab, ocrelizumab (anti-CD20), cladribine. Ocrelizumab approved for primary progressive MS."
+  },
+  {
+    "id": 358,
+    "chapter": 26,
+    "front": "What is the classic triad of normal pressure hydrocephalus (NPH)?",
+    "back": "Hakim-Adams triad: Wet (urinary incontinence), Wobbly (gait ataxia — magnetic gait), Wacky (dementia — subcortical). CT/MRI: ventriculomegaly out of proportion to sulcal atrophy. LP with CSF drainage (tap test) — improvement diagnostic. Treat: ventriculoperitoneal shunt."
+  },
+  {
+    "id": 359,
+    "chapter": 26,
+    "front": "What distinguishes Alzheimer dementia from Lewy body dementia?",
+    "back": "Alzheimer: progressive amnesia first, tau/amyloid pathology, later behavioral/visuospatial changes. Lewy body DLB: visual hallucinations, parkinsonism, fluctuating cognition, REM sleep behavior disorder, sensitivity to antipsychotics. DLB: dopamine imaging (DaTscan) shows reduced uptake."
+  },
+  {
+    "id": 360,
+    "chapter": 26,
+    "front": "What is myasthenia gravis and its mechanism?",
+    "back": "Autoimmune antibodies against nicotinic acetylcholine receptors (AChR) at neuromuscular junction → muscle fatigue with use. Ptosis, diplopia, dysarthria/dysphagia, proximal weakness. Diagnose: AChR antibodies (85%), anti-MuSK (10%), edrophonium test, single-fiber EMG. Treat: pyridostigmine, immunosuppressants, thymectomy."
+  },
+  {
+    "id": 361,
+    "chapter": 27,
+    "front": "What are the SIRS criteria and what defines sepsis under Sepsis-3?",
+    "back": "Sepsis-3: life-threatening organ dysfunction caused by dysregulated host response to infection. qSOFA ≥2: RR ≥22, AMS, SBP ≤100. Septic shock: vasopressors needed to maintain MAP ≥65 mmHg + lactate >2 mmol/L despite adequate fluids."
+  },
+  {
+    "id": 362,
+    "chapter": 27,
+    "front": "What is the Surviving Sepsis Campaign bundle (Hour-1)?",
+    "back": "1) Measure lactate; 2) Blood cultures before antibiotics; 3) Administer broad-spectrum antibiotics within 1h; 4) IV crystalloid 30 mL/kg for hypotension or lactate ≥4; 5) Vasopressors (norepinephrine first-line) if hypotension persists."
+  },
+  {
+    "id": 363,
+    "chapter": 27,
+    "front": "What organisms cause gram-negative bacteremia and how are they treated?",
+    "back": "E. coli, Klebsiella, Pseudomonas, Enterobacter, Proteus. Empiric: piperacillin-tazobactam, cefepime, or carbapenem (for ESBL/high-risk). Pseudomonas coverage: anti-pseudomonal beta-lactam ± aminoglycoside for severe infection."
+  },
+  {
+    "id": 364,
+    "chapter": 27,
+    "front": "What is the mechanism of MRSA resistance and its treatment?",
+    "back": "MRSA: mecA gene encodes PBP2a — altered penicillin-binding protein with low affinity for beta-lactams. Treat: vancomycin (skin/soft tissue, bacteremia), daptomycin (bacteremia, right-sided endocarditis), linezolid (pneumonia — not bacteremic)."
+  },
+  {
+    "id": 365,
+    "chapter": 27,
+    "front": "What is Clostridioides difficile colitis and its treatment?",
+    "back": "Toxin A and B-producing C. diff after antibiotic disruption of gut flora. Watery diarrhea, abdominal pain, leukocytosis. Diagnose: NAAT (PCR) or GDH + toxin assay. Mild-moderate: oral vancomycin or fidaxomicin (10 days). Severe: oral vancomycin + IV metronidazole. Recurrent: fidaxomicin or bezlotoxumab."
+  },
+  {
+    "id": 366,
+    "chapter": 27,
+    "front": "What is the treatment for Lyme disease and its stages?",
+    "back": "Early localized (EM rash): doxycycline 100mg BID × 10–14 days. Early disseminated (cardiac/facial palsy): doxycycline. Late disseminated (Lyme arthritis): doxycycline or amoxicillin 28 days. Lyme meningitis: IV ceftriaxone 2–4 weeks."
+  },
+  {
+    "id": 367,
+    "chapter": 27,
+    "front": "What is the empiric treatment for bacterial meningitis?",
+    "back": "Ceftriaxone 2g IV q12h + vancomycin (for MRSA/PCN-resistant Strep pneumo) + dexamethasone (before or with first antibiotic dose — reduces hearing loss and mortality). Add ampicillin for Listeria coverage in >50 years, immunocompromised, or pregnant."
+  },
+  {
+    "id": 368,
+    "chapter": 27,
+    "front": "What CSF findings distinguish bacterial from viral meningitis?",
+    "back": "Bacterial: cloudy, WBC >1000 (PMN predominant), protein >100, glucose <40, Gram stain positive. Viral: clear, WBC 10–500 (lymphocytic), normal/slightly high protein, normal glucose."
+  },
+  {
+    "id": 369,
+    "chapter": 27,
+    "front": "What are the four classic signs of meningitis?",
+    "back": "1) Nuchal rigidity (resistance to neck flexion), 2) Kernig sign (knee cannot extend when hip flexed 90°), 3) Brudzinski sign (involuntary knee flexion when neck flexed), 4) Photophobia/phonophobia. Together with fever and headache = classic triad."
+  },
+  {
+    "id": 370,
+    "chapter": 27,
+    "front": "What is the treatment for Staphylococcus aureus bacteremia?",
+    "back": "MSSA: nafcillin or oxacillin (or cefazolin if renal dosing needed). MRSA: vancomycin IV (target AUC/MIC ≥400) or daptomycin 6 mg/kg/day. Minimum 4 weeks for complicated bacteremia/endocarditis; 2 weeks for uncomplicated with no endocarditis on echo."
+  },
+  {
+    "id": 371,
+    "chapter": 27,
+    "front": "What is influenza and how is it treated?",
+    "back": "Influenza A/B — sudden fever, myalgia, headache, cough. Diagnose: rapid antigen test, PCR (gold standard). Treat within 48h: oseltamivir (Tamiflu), zanamivir, peramivir, baloxavir. Benefit even after 48h in hospitalized/severe cases."
+  },
+  {
+    "id": 372,
+    "chapter": 27,
+    "front": "What is the drug of choice for urinary tract infections?",
+    "back": "Uncomplicated cystitis (women): nitrofurantoin × 5 days or TMP-SMX × 3 days (if local resistance <20%) or fosfomycin × 1 dose. Pyelonephritis: fluoroquinolone × 7 days (ciprofloxacin) or TMP-SMX × 14 days. Culture and sensitivity guide definitive therapy."
+  },
+  {
+    "id": 373,
+    "chapter": 28,
+    "front": "What is the CD4 threshold for common AIDS-defining opportunistic infections?",
+    "back": "<500: recurrent bacterial infections, HSV, HZV, oral thrush. <200: PCP, Toxoplasma, PML, Cryptococcus. <100: MAC, CMV retinitis, cryptosporidiosis. <50: CMV, disseminated MAC, CNS lymphoma."
+  },
+  {
+    "id": 374,
+    "chapter": 28,
+    "front": "What is the first-line ART regimen for HIV in 2025?",
+    "back": "Integrase strand transfer inhibitor (INSTI)-based: bictegravir/tenofovir alafenamide/emtricitabine (Biktarvy) — preferred for most. Alternatively: dolutegravir + tenofovir/emtricitabine. Cabotegravir + rilpivirine (LA injectable monthly) for adherent patients."
+  },
+  {
+    "id": 375,
+    "chapter": 28,
+    "front": "What are the targets for AIDS-defining conditions prophylaxis?",
+    "back": "CD4 <200: TMP-SMX (PCP prophylaxis, also covers Toxoplasma). CD4 <100: add toxoplasma prophylaxis if IgG positive (TMP-SMX covers both). CD4 <50: azithromycin weekly for MAC prophylaxis. Discontinue prophylaxis when CD4 >200 for 3+ months on ART."
+  },
+  {
+    "id": 376,
+    "chapter": 28,
+    "front": "What is cryptococcal meningitis and its treatment?",
+    "back": "Cryptococcus neoformans in HIV (CD4 <100). Subacute meningitis: headache, fever, CSF with India ink positive (encapsulated yeast), elevated opening pressure. Treatment: liposomal amphotericin B + flucytosine (induction 2 weeks) → fluconazole (consolidation 8 weeks) → maintenance."
+  },
+  {
+    "id": 377,
+    "chapter": 28,
+    "front": "What is the mechanism of NRTIs?",
+    "back": "Nucleoside/Nucleotide Reverse Transcriptase Inhibitors — competitive inhibitors lacking 3'-OH group → chain termination of viral DNA synthesis. Examples: tenofovir, emtricitabine, abacavir, lamivudine. Nucleotides (tenofovir) do not require initial phosphorylation."
+  },
+  {
+    "id": 378,
+    "chapter": 28,
+    "front": "What is immune reconstitution inflammatory syndrome (IRIS)?",
+    "back": "Paradoxical worsening of an existing or unmasking of a subclinical OI after starting ART — as recovering immune system mounts inflammatory response. High risk: starting ART with CD4 <100, within first 3 months. Treatment: continue ART, anti-inflammatory therapy (steroids for severe IRIS)."
+  },
+  {
+    "id": 379,
+    "chapter": 28,
+    "front": "What is CMV retinitis and its treatment?",
+    "back": "Most common CMV disease in AIDS (CD4 <50). Painless progressive visual loss, floaters, field loss. Fundoscopy: 'pizza pie' exudates with hemorrhages. Treatment: ganciclovir IV (induction) or oral valganciclovir (maintenance). Intravitreal ganciclovir for immediate sight-threatening lesions."
+  },
+  {
+    "id": 380,
+    "chapter": 28,
+    "front": "What is the prophylaxis for HIV-negative individuals exposed to HIV?",
+    "back": "PrEP (pre-exposure prophylaxis): tenofovir disoproxil fumarate + emtricitabine daily — reduces HIV risk by >99%. Or injectable cabotegravir q2 months (HPTN 083). PEP (post-exposure): same TDF/FTC + raltegravir (or dolutegravir) started within 72h, 28 days."
+  },
+  {
+    "id": 381,
+    "chapter": 28,
+    "front": "What is the Pneumocystis jirovecii pneumonia (PCP) prophylaxis and treatment?",
+    "back": "Prophylaxis: TMP-SMX DS one tablet daily (CD4 <200). Alternative: dapsone, atovaquone. Treatment of active PCP: TMP-SMX high-dose (15–20 mg/kg/day TMP IV) × 21 days. Add prednisone if PaO2 <70 or A-a gradient >35 — reduces mortality."
+  },
+  {
+    "id": 382,
+    "chapter": 28,
+    "front": "What is Toxoplasma encephalitis in HIV?",
+    "back": "CD4 <100, IgG positive. Multiple ring-enhancing lesions on MRI, often in basal ganglia. Fever, headache, focal neurological deficits. Empiric treatment: pyrimethamine + sulfadiazine + leucovorin. If no improvement at 2 weeks → brain biopsy to exclude CNS lymphoma."
+  },
+  {
+    "id": 383,
+    "chapter": 28,
+    "front": "What abacavir reaction must be tested before prescribing?",
+    "back": "HLA-B*5701 testing mandatory before abacavir — carriers have 55% risk of hypersensitivity reaction (fever, rash, GI, respiratory symptoms within 6 weeks; life-threatening on rechallenge). Abacavir is contraindicated in HLA-B*5701 positive patients."
+  },
+  {
+    "id": 384,
+    "chapter": 28,
+    "front": "What is the CD4 count and viral load used for in HIV monitoring?",
+    "back": "CD4 count: immune status — guides OI prophylaxis (not for monitoring ART response). Viral load (HIV RNA): monitors ART efficacy — goal is undetectable (<50 copies/mL). Detectable VL on ART suggests resistance or adherence issues. U=U (Undetectable=Untransmittable)."
+  },
+  {
+    "id": 385,
+    "chapter": 29,
+    "front": "What are the ACR/EULAR 2010 classification criteria for RA?",
+    "back": "Score ≥6/10 classifies RA: joints involved (1–4 small/medium: 1pt; >10: 5pts), serology (RF or anti-CCP: 2–3pts), acute phase (CRP/ESR: 1pt), duration >6 weeks (1pt). Early aggressive DMARD therapy to prevent joint destruction."
+  },
+  {
+    "id": 386,
+    "chapter": 29,
+    "front": "What is the mechanism and major toxicity of methotrexate in RA?",
+    "back": "Inhibits DHFR → blocks folate synthesis → antiproliferative + anti-inflammatory effects. Major toxicities: hepatotoxicity (monitor LFTs), bone marrow suppression, pneumonitis. Folic acid supplementation reduces mucositis/hepatotoxicity. Contraindicated in pregnancy, severe renal impairment, hepatic disease."
+  },
+  {
+    "id": 387,
+    "chapter": 29,
+    "front": "What is the target-to-treat strategy in RA?",
+    "back": "Treat to achieve remission (DAS28 <2.6) or low disease activity — reassess and escalate therapy every 3 months until target reached. Prevents joint damage progression, which correlates with functional disability."
+  },
+  {
+    "id": 388,
+    "chapter": 29,
+    "front": "What are the diagnostic criteria for systemic lupus erythematosus (SLE)?",
+    "back": "ACR/EULAR 2019 criteria: positive ANA (entry criterion) + score ≥10. Domains: constitutional, hematologic (hemolytic anemia, thrombocytopenia, leukopenia), neuropsychiatric, mucocutaneous (malar rash, ACLE), serosal (pleuritis, pericarditis), musculoskeletal, renal, immunology (anti-dsDNA, anti-Sm, complement)."
+  },
+  {
+    "id": 389,
+    "chapter": 29,
+    "front": "What class of nephritis most commonly requires aggressive therapy in lupus?",
+    "back": "Class III (focal) and Class IV (diffuse proliferative) lupus nephritis — most severe, risk of ESRD. Induction: mycophenolate mofetil + corticosteroids (preferred) or cyclophosphamide + steroids. Maintenance: mycophenolate or azathioprine."
+  },
+  {
+    "id": 390,
+    "chapter": 29,
+    "front": "What is the HLA association with ankylosing spondylitis?",
+    "back": "HLA-B27 in >90% of patients. Axial spondyloarthritis: inflammatory back pain, sacroiliitis, syndesmophytes (bamboo spine). Extra-articular: uveitis, IBD, psoriasis, aortic regurgitation. Treat: NSAIDs first-line; anti-TNF or IL-17 inhibitors (secukinumab) for refractory disease."
+  },
+  {
+    "id": 391,
+    "chapter": 29,
+    "front": "What is gout and the mechanism of uric acid crystal formation?",
+    "back": "Monosodium urate (MSU) crystal deposition in joints from hyperuricemia (overproduction or underexcretion of uric acid). Gouty attacks: intense inflammatory arthritis, 1st MTP (podagra) most common. Negatively birefringent needle-shaped crystals on polarized microscopy."
+  },
+  {
+    "id": 392,
+    "chapter": 29,
+    "front": "What is the acute treatment for a gout attack?",
+    "back": "NSAIDs (indomethacin, naproxen), colchicine (1.2 mg then 0.6 mg 1h later — within 24–36h of attack), or prednisone for NSAIDs/colchicine-contraindicated patients. DO NOT start or stop urate-lowering therapy during acute attack (can prolong or precipitate attack)."
+  },
+  {
+    "id": 393,
+    "chapter": 29,
+    "front": "What is the mechanism of allopurinol and febuxostat?",
+    "back": "Both inhibit xanthine oxidase — enzyme converting hypoxanthine → xanthine → uric acid. Allopurinol: xanthine analog, dose adjusted for CKD. Febuxostat: non-purine selective inhibitor, less dose adjustment needed. Target uric acid <6 mg/dL (<5 mg/dL in tophaceous gout)."
+  },
+  {
+    "id": 394,
+    "chapter": 29,
+    "front": "What is systemic sclerosis (scleroderma) and its subtypes?",
+    "back": "Autoimmune fibrosis and vasculopathy. Limited (lcSSc): anti-centromere antibodies, CREST (Calcinosis, Raynaud, Esophageal dysmotility, Sclerodactyly, Telangiectasias), slower progression, pulmonary HTN. Diffuse (dcSSc): anti-Scl-70 (anti-topoisomerase I), widespread skin and organ fibrosis, ILD, renal crisis."
+  },
+  {
+    "id": 395,
+    "chapter": 29,
+    "front": "What is scleroderma renal crisis and its treatment?",
+    "back": "Abrupt onset hypertension + AKI in dcSSc — mediated by renin-angiotensin activation. ACE inhibitors (captopril) are the treatment of choice — even with AKI. Avoid steroids (precipitate renal crisis). Early diagnosis and aggressive ACE-I therapy may prevent permanent dialysis."
+  },
+  {
+    "id": 396,
+    "chapter": 29,
+    "front": "What is the anti-CCP antibody and its significance in RA?",
+    "back": "Anti-cyclic citrullinated peptide (anti-CCP) antibody — more specific than RF for RA (specificity >95%). Present years before clinical disease. Anti-CCP+ RA: more aggressive disease, higher risk of erosions, worse prognosis. Used in diagnosis and risk stratification."
+  },
+  {
+    "id": 397,
+    "chapter": 30,
+    "front": "What are the ABCDEs of melanoma detection?",
+    "back": "Asymmetry, Border irregularity, Color variation (multiple shades), Diameter >6mm, Evolution (changing lesion). Also: 'ugly duckling' sign — lesion that looks different from others."
+  },
+  {
+    "id": 398,
+    "chapter": 30,
+    "front": "What is Stevens-Johnson syndrome (SJS) and what causes it?",
+    "back": "Severe mucocutaneous reaction with epidermal detachment <10% BSA (TEN >30%). Caused by drugs: allopurinol, carbamazepine, lamotrigine, sulfonamides, NSAIDs. Also HLA-B*1502 (carbamazepine) and HLA-B*5801 (allopurinol) in Asians. Treat: stop drug, supportive care (burn unit), IVIG or cyclosporine."
+  },
+  {
+    "id": 399,
+    "chapter": 30,
+    "front": "What is erythema multiforme and its common causes?",
+    "back": "Target lesions (3-zone: dark center, pale ring, erythematous halo). Most commonly HSV-triggered (EM minor). Can progress to SJS (drug-associated). Treat: HSV prophylaxis (valacyclovir) for recurrent EM; supportive care."
+  },
+  {
+    "id": 400,
+    "chapter": 30,
+    "front": "What is psoriasis and its first-line treatment?",
+    "back": "Chronic plaque psoriasis: well-demarcated erythematous plaques with silvery scale (extensor surfaces, scalp, nails). Pathology: T-cell mediated keratinocyte hyperproliferation (IL-17, IL-23). Mild: topical steroids, vitamin D analogues (calcipotriol). Moderate-severe: methotrexate, biologics (anti-TNF, anti-IL-17, anti-IL-23)."
+  },
+  {
+    "id": 401,
+    "chapter": 30,
+    "front": "What is lichen planus?",
+    "back": "Inflammatory condition: 6 P's — Pruritic, Polygonal, Purple, Planar, Papules, Plaques. Wickham striae (fine white lines). Affects wrists, oral mucosa. Associated with hepatitis C. Resolves in months-years; may leave post-inflammatory hyperpigmentation. Treat: topical steroids."
+  },
+  {
+    "id": 402,
+    "chapter": 30,
+    "front": "What is the triad of dermatomyositis?",
+    "back": "Proximal muscle weakness + characteristic skin findings + elevated muscle enzymes (CK, aldolase, LDH). Skin: Gottron papules (knuckle papules), heliotrope rash (periorbital), V-sign/Shawl sign, mechanic's hands. Anti-Jo-1 antibody: ILD + arthritis + mechanic's hands triad."
+  },
+  {
+    "id": 403,
+    "chapter": 30,
+    "front": "What are the skin signs of internal malignancy?",
+    "back": "Acanthosis nigricans: insulin resistance/GI malignancy. Dermatomyositis: underlying cancer (lung, ovary, GI). Bazex syndrome: psoriasiform lesions → lung/head-neck cancer. Leser-Trélat sign: sudden eruption of multiple seborrheic keratoses → GI malignancy. Sweet syndrome: AML."
+  },
+  {
+    "id": 404,
+    "chapter": 30,
+    "front": "What is the difference between cellulitis and erysipelas?",
+    "back": "Erysipelas: superficial dermis, sharply demarcated raised border, face/lower extremity, Group A Strep. Cellulitis: deeper dermis/subcutaneous, diffuse borders, typically Group A Strep or S. aureus. Both: treat with beta-lactams (amoxicillin, cephalexin, or IV cefazolin for severe)."
+  },
+  {
+    "id": 405,
+    "chapter": 30,
+    "front": "What is pemphigus vulgaris and its autoantibody?",
+    "back": "Autoimmune blistering disease: IgG antibodies against desmoglein 1 and 3 (desmosomal cadherins) → acantholysis → fragile intraepidermal blisters (Nikolsky sign positive). Mucosal involvement common. Treat: high-dose systemic steroids + steroid-sparing agents (rituximab now first-line in many centers)."
+  },
+  {
+    "id": 406,
+    "chapter": 31,
+    "front": "What is the Goldman Revised Cardiac Risk Index?",
+    "back": "6 factors (1 point each): ischemic heart disease, congestive heart failure, cerebrovascular disease, insulin-dependent DM, creatinine >2.0, high-risk surgery. Score 0: 0.4% MACE; 1: 1%; 2: 2.4%; ≥3: 5.4% risk of major adverse cardiac events perioperatively."
+  },
+  {
+    "id": 407,
+    "chapter": 31,
+    "front": "What is the perioperative management of anticoagulation in patients on warfarin?",
+    "back": "Low-risk procedure: continue warfarin. High-bleeding procedure: stop warfarin 5 days before; bridge with LMWH if high thromboembolic risk (mechanical mitral valve, AF with CHA₂DS₂-VASc ≥5, VTE <3 months). BRIDGE trial: bridging not beneficial for non-valvular AF."
+  },
+  {
+    "id": 408,
+    "chapter": 31,
+    "front": "What is the PADUA score for VTE prophylaxis in medical inpatients?",
+    "back": "Assesses VTE risk: malignancy (3), prior VTE (3), reduced mobility (3), thrombophilia (3), trauma/surgery in past month (2), age ≥70 (1), heart/respiratory failure, ACS, acute ischemic stroke (each 1). Score ≥4 = high risk → pharmacologic prophylaxis (LMWH/UFH)."
+  },
+  {
+    "id": 409,
+    "chapter": 31,
+    "front": "What is delirium and its risk factors in hospitalized patients?",
+    "back": "Acute fluctuating confusion with disturbance of attention/consciousness. Predisposing: advanced age, dementia, sensory impairment, functional impairment. Precipitating: medications (anticholinergics, opioids, benzos), infection, pain, metabolic, restraints, sleep deprivation. Prevent with HELP program (orientation, early mobilization, sleep hygiene)."
+  },
+  {
+    "id": 410,
+    "chapter": 31,
+    "front": "What are the CAM (Confusion Assessment Method) criteria for delirium?",
+    "back": "Acute onset + fluctuating course + (inattention) + (disorganized thinking OR altered level of consciousness). Must have features 1+2+ either 3 or 4. Sensitivity 94%, specificity 89% compared to psychiatric evaluation."
+  },
+  {
+    "id": 411,
+    "chapter": 31,
+    "front": "What is transfusion-related acute lung injury (TRALI)?",
+    "back": "Non-cardiogenic pulmonary edema within 6 hours of transfusion — due to donor HLA antibodies activating recipient neutrophils → capillary leak. Clinical: acute hypoxia, bilateral infiltrates, no fluid overload (TACO has elevated PCWP). Treat: supportive care (no diuretics). Most common cause of transfusion-related death."
+  },
+  {
+    "id": 412,
+    "chapter": 31,
+    "front": "What is the CURB-65-based discharge decision for CAP?",
+    "back": "Score 0–1: outpatient safe. Score 2: inpatient admission appropriate. Score ≥3: severe, ICU consideration. PSI (Pneumonia Severity Index) is more detailed: classes I–III outpatient, IV–V hospitalize or ICU."
+  },
+  {
+    "id": 413,
+    "chapter": 31,
+    "front": "What is catheter-associated UTI (CAUTI) and its prevention?",
+    "back": "UTI in patient with indwelling urinary catheter ≥2 days. Prevention: avoid unnecessary catheters, daily review for catheter necessity, sterile insertion, closed drainage systems, maintain downward drainage. Treat CAUTI only when symptomatic (bacteriuria alone does not require treatment in most cases)."
+  },
+  {
+    "id": 414,
+    "chapter": 31,
+    "front": "What is the NEWS2 score?",
+    "back": "National Early Warning Score 2 — vital sign-based rapid deterioration alert: RR, SpO2 (with hypercapnic adjustment), supplemental O2, SBP, heart rate, level of consciousness, temperature. Score ≥5 = high clinical risk; ≥7 = emergency response. Predicts clinical deterioration and ICU transfer."
+  },
+  {
+    "id": 415,
+    "chapter": 31,
+    "front": "What medications should be held perioperatively for major elective surgery?",
+    "back": "Hold: NSAIDs (7 days), anticoagulants (see bridge protocol), oral hypoglycemics (day of surgery), SGLT2i (3–4 days before — risk of DKA), lithium, herbal supplements. Continue: beta-blockers, antihypertensives, statins, corticosteroids. Hold ACE-I/ARB day of surgery (hypotension risk)."
+  },
+  {
+    "id": 416,
+    "chapter": 31,
+    "front": "What is sepsis-induced myocardial dysfunction?",
+    "back": "Reversible systolic and diastolic dysfunction in sepsis — due to cytokines (TNF, IL-1), myocardial depressant factor, nitric oxide-induced cardiomyopathy. Echo: global hypokinesis, dilated LV, EF may be normal (high output initially). Usually recovers with treatment of sepsis. Dobutamine if low CO despite adequate preload."
+  },
+  {
+    "id": 417,
+    "chapter": 31,
+    "front": "What is rapid sequence intubation (RSI)?",
+    "back": "Technique for emergency airway management: preoxygenate → sedation/induction agent (ketamine, etomidate) → succinylcholine or rocuronium (muscle relaxant) → cricoid pressure (controversial) → intubation within 1 minute. Succinylcholine avoided in hyperkalemia, burns, rhabdomyolysis, neuromuscular disease."
+  },
+  {
+    "id": 418,
+    "chapter": 31,
+    "front": "What are the components of a 'time-out' before procedures?",
+    "back": "WHO Surgical Safety Checklist: confirm patient identity, procedure and site, informed consent, equipment available, allergies, antibiotic prophylaxis given, VTE prophylaxis, imaging available. Performed before incision. Reduces surgical errors by >50%."
+  },
+  {
+    "id": 419,
+    "chapter": 31,
+    "front": "What is the STOP-BANG questionnaire used for?",
+    "back": "Screens for obstructive sleep apnea perioperatively: Snoring, Tired, Observed apnea, Pressure (treated), BMI >35, Age >50, Neck circumference >40cm, Gender male. Score ≥3 = high risk for OSA → consider sleep study before elective surgery."
+  },
+  {
+    "id": 420,
+    "chapter": 31,
+    "front": "What is ICU-acquired weakness (ICUAW)?",
+    "back": "Muscle wasting and weakness from immobility, sepsis, and prolonged mechanical ventilation. Presents as difficulty weaning from ventilator, symmetrical flaccid weakness. Risk factors: prolonged MV, steroids, neuromuscular blockers, hyperglycemia. Prevention: early mobilization, glycemic control, minimize sedation."
+  },
+  {
+    "id": 421,
+    "chapter": 32,
+    "front": "What is the CYP450 system and why does it matter clinically?",
+    "back": "Cytochrome P450 enzymes (mainly CYP3A4, 2D6, 2C9, 2C19, 1A2) in liver metabolize ~90% of drugs. Inducers increase metabolism (reduce drug levels); inhibitors decrease metabolism (increase drug levels, toxicity). Key: narrow therapeutic index drugs + inhibitors/inducers = dangerous interactions."
+  },
+  {
+    "id": 422,
+    "chapter": 32,
+    "front": "What are the major CYP3A4 inhibitors and their clinical impact?",
+    "back": "Strong inhibitors: grapefruit juice, azole antifungals (ketoconazole, fluconazole), HIV PIs (ritonavir — intentional booster), macrolides (clarithromycin, erythromycin), diltiazem/verapamil. Impact: statin myopathy (statins + azoles), QT prolongation (macrolides + QT-prolonging drugs), excessive sedation (benzodiazepines + azoles)."
+  },
+  {
+    "id": 423,
+    "chapter": 32,
+    "front": "What are the major CYP3A4 inducers and their clinical impact?",
+    "back": "Rifampin (most potent), carbamazepine, phenytoin, St. John's Wort, barbiturates. Impact: reduced warfarin effect (INR drops), reduced contraceptive efficacy (OCP failure), reduced HIV antiretroviral levels, reduced immunosuppressant levels (transplant rejection)."
+  },
+  {
+    "id": 424,
+    "chapter": 32,
+    "front": "What is the bioavailability of a drug and what affects first-pass metabolism?",
+    "back": "Bioavailability (F%) = fraction of administered dose reaching systemic circulation. First-pass effect: extensive hepatic/intestinal metabolism before reaching systemic circulation. High first-pass drugs (low bioavailability): morphine, propranolol, lidocaine, nitroglycerin, verapamil, nifedipine. CYP inhibitors increase bioavailability of these drugs."
+  },
+  {
+    "id": 425,
+    "chapter": 32,
+    "front": "What is the loading dose formula?",
+    "back": "Loading dose = (Cpss × Vd) / F. Where: Cpss = target steady-state concentration, Vd = volume of distribution, F = bioavailability. Used when rapid achievement of therapeutic level is needed (amiodarone, digoxin, phenytoin, gentamicin)."
+  },
+  {
+    "id": 426,
+    "chapter": 32,
+    "front": "What are the dangerous drug interactions with warfarin?",
+    "back": "Increased INR (bleeding risk): amiodarone, azole antifungals, macrolides, statins, SSRIs, metronidazole, NSAIDs. Decreased INR (clotting risk): rifampin, carbamazepine, phenytoin, St. John's Wort, nafcillin, high vitamin K intake. Monitor INR closely with any new medication."
+  },
+  {
+    "id": 427,
+    "chapter": 32,
+    "front": "What is serotonin syndrome and what drugs cause it?",
+    "back": "Excess serotonergic activity: agitation, tremor, diarrhea, hyperthermia, diaphoresis, hyperreflexia, clonus (diagnostic). Caused by: SSRIs + MAOIs (most dangerous), SSRIs + tramadol/linezolid/fentanyl/triptans. Treat: discontinue offending agents, benzodiazepines, cyproheptadine, cooling."
+  },
+  {
+    "id": 428,
+    "chapter": 32,
+    "front": "What is digoxin toxicity and its management?",
+    "back": "Narrow therapeutic index (0.5–0.9 ng/mL). Toxicity: GI (nausea, vomiting), visual (yellow-green halos, color changes), cardiac (AV block, ventricular arrhythmias). Precipitated by hypokalemia, hypomagnesemia, renal failure. Treat: digoxin-specific antibody fragments (Digibind) for life-threatening toxicity."
+  },
+  {
+    "id": 429,
+    "chapter": 32,
+    "front": "What is the mechanism and toxicity of aminoglycosides?",
+    "back": "Inhibit 30S ribosomal subunit → bactericidal against gram-negatives and synergy against gram-positives. Toxicities: nephrotoxicity (proximal tubular injury — monitor Cr daily), ototoxicity (cochlear/vestibular — irreversible). Extended-interval dosing (once daily) reduces nephrotoxicity vs. conventional dosing."
+  },
+  {
+    "id": 430,
+    "chapter": 32,
+    "front": "What is the pharmacokinetic principle of zero-order vs. first-order elimination?",
+    "back": "First-order: constant fraction eliminated per unit time (most drugs); linear kinetics, t½ constant. Zero-order: constant amount eliminated per unit time (saturated enzymes); nonlinear kinetics, t½ increases with dose (phenytoin, aspirin at toxic doses, ethanol, theophylline). Small dose changes in zero-order → disproportionate concentration changes."
+  },
+  {
+    "id": 431,
+    "chapter": 32,
+    "front": "What are the renally-cleared drugs requiring dose adjustment in CKD?",
+    "back": "MEAN acronym: Metformin (hold if eGFR <30), Enoxaparin (reduce dose), Antibiotics (aminoglycosides, vancomycin, beta-lactams), NSAIDs (avoid), Digoxin, Allopurinol, Methotrexate, Gabapentin, H2 blockers, Direct thrombin/Xa inhibitors (check individual drug thresholds)."
+  },
+  {
+    "id": 432,
+    "chapter": 32,
+    "front": "What is the risk of QT prolongation and which drug classes cause it?",
+    "back": "QTc >500 ms or increase >60 ms: risk of torsades de pointes → VF. Drug classes: antiarrhythmics (Class IA and III), antibiotics (macrolides, fluoroquinolones), antifungals (azoles), antipsychotics (haloperidol, quetiapine), antidepressants (TCAs, citalopram), antiemetics (ondansetron, domperidone). Synergistic with hypokalemia/hypomagnesemia."
+  },
+  {
+    "id": 433,
+    "chapter": 32,
+    "front": "What is vancomycin AUC-guided dosing?",
+    "back": "Current ASHP/IDSA guidelines: target AUC/MIC ratio of 400–600 mg·h/L for MRSA (assuming MIC of 1 mg/L). AUC-guided dosing is superior to trough-only monitoring — reduces nephrotoxicity while maintaining efficacy. Use Bayesian pharmacokinetics modeling (versus empiric fixed dosing)."
+  },
+  {
+    "id": 434,
+    "chapter": 32,
+    "front": "What are the pharmacokinetic changes in elderly patients?",
+    "back": "Decreased: renal clearance (GFR decreases ~1 mL/min/year after 40), hepatic first-pass, albumin (increased free drug for highly protein-bound drugs). Increased: body fat (larger Vd for lipophilic drugs), t½. Result: lower doses needed for renally-cleared drugs; monitor for drug accumulation."
+  },
+  {
+    "id": 435,
+    "chapter": 32,
+    "front": "What is P-glycoprotein (P-gp) and its role in drug interactions?",
+    "back": "Efflux transporter (MDR1/ABCB1) that pumps drugs OUT of cells — expressed in intestine, liver, kidney, BBB. P-gp inhibitors (amiodarone, verapamil, quinidine): increase digoxin/dabigatran levels. P-gp inducers (rifampin): reduce drug absorption. Important for dabigatran (not metabolized by CYP, but is P-gp substrate)."
+  },
+  {
+    "id": 436,
+    "chapter": 32,
+    "front": "What is the Beers Criteria?",
+    "back": "American Geriatrics Society list of potentially inappropriate medications for adults ≥65 years. Examples to avoid: benzodiazepines (falls, fractures), tricyclic antidepressants (anticholinergic), NSAIDs >3 months (GI bleed, renal impairment), sulfonylureas (prolonged hypoglycemia), first-generation antihistamines (diphenhydramine — confusion)."
+  },
+  {
+    "id": 437,
+    "chapter": 32,
+    "front": "What is the mechanism and clinical use of N-acetylcysteine (NAC)?",
+    "back": "NAC replenishes glutathione → detoxifies NAPQI in acetaminophen overdose. Also used: contrast-induced AKI prophylaxis (controversial), mucolytic (inhaled for CF/COPD). IV NAC: 3-bag protocol (150 mg/kg over 1h, then 50 mg/kg over 4h, then 100 mg/kg over 16h). Most effective within 8–10h of APAP ingestion."
+  },
+  {
+    "id": 438,
+    "chapter": 32,
+    "front": "What is medication reconciliation and why is it critical during transitions of care?",
+    "back": "Process of comparing a patient's medication orders to all medications the patient has been taking — at admission, transfer, and discharge. Most medication errors occur at care transitions (admission and discharge). Errors include omissions, duplications, dosing errors, interactions. Pharmacist-led reconciliation reduces ADEs by 50–70%."
+  },
+  {
+    "id": 439,
+    "chapter": 32,
+    "front": "What are the STOPP/START criteria?",
+    "back": "STOPP (Screening Tool of Older Persons' Prescriptions) — inappropriate medications in elderly. START (Screening Tool to Alert to Right Treatment) — evidence-based omissions. Identify: over-prescribing (polypharmacy) and under-prescribing (missed preventive medications). Complementary to Beers criteria (evidence-based, European origin)."
+  },
+  {
+    "id": 440,
+    "chapter": 32,
+    "front": "What is the clinical significance of protein binding for drugs like phenytoin and warfarin?",
+    "back": "Highly protein-bound drugs (phenytoin 90%, warfarin 99%): only free drug is pharmacologically active. Low albumin states (cirrhosis, nephrotic, critical illness) → increased free drug fraction → toxicity at 'normal' total drug levels. Measure free phenytoin in hypoalbuminemia; adjust warfarin with albumin changes."
+  },
+  {
+    "id": 441,
+    "chapter": 1,
+    "front": "What is the difference between prevalence and incidence?",
+    "back": "Prevalence: proportion of population WITH disease at a given time (snapshot). Incidence: rate of NEW cases occurring in population over a time period. Prevalence = Incidence × Disease duration."
+  },
+  {
+    "id": 442,
+    "chapter": 2,
+    "front": "What is the normal central venous pressure (CVP)?",
+    "back": "Normal CVP 2–8 mmHg (reflects right atrial pressure and preload). Low CVP: hypovolemia. Elevated CVP: RV failure, cardiac tamponade, PEEP, tension pneumothorax, superior vena cava obstruction."
+  },
+  {
+    "id": 443,
+    "chapter": 3,
+    "front": "What is the Framingham risk score?",
+    "back": "10-year ASCVD (atherosclerotic cardiovascular disease) risk calculator using age, sex, total and HDL cholesterol, SBP, smoking, and diabetes. Replaced by pooled cohort equations (ACC/AHA 2013). Used to guide statin therapy decisions."
+  },
+  {
+    "id": 444,
+    "chapter": 4,
+    "front": "What is right ventricular infarction and its management?",
+    "back": "From RCA occlusion — presents with hypotension + clear lungs + elevated JVP. Diagnose: ST elevation in V3R/V4R. Management: aggressive IV fluids (preload-dependent), avoid nitrates and diuretics (reduce preload → shock). Early revascularization."
+  },
+  {
+    "id": 445,
+    "chapter": 5,
+    "front": "What is the EVEREST trial's finding on tolvaptan in HF?",
+    "back": "Tolvaptan reduced weight and dyspnea acutely but showed NO mortality benefit or reduction in CV mortality/HF hospitalizations at long-term follow-up. Short-term use appropriate for symptomatic hyponatremia in HF only."
+  },
+  {
+    "id": 446,
+    "chapter": 6,
+    "front": "What is the mechanism of the normal electrocardiogram P wave?",
+    "back": "P wave = atrial depolarization. Generated by SA node impulse spreading through both atria. Duration <120 ms, amplitude <2.5 mm. Notched P in II: left atrial enlargement (P mitrale). Peaked P >2.5mm in II: right atrial enlargement (P pulmonale)."
+  },
+  {
+    "id": 447,
+    "chapter": 7,
+    "front": "What is the characteristic murmur of hypertrophic obstructive cardiomyopathy (HOCM)?",
+    "back": "Harsh crescendo-decrescendo systolic murmur at LLSB. Increases with Valsalva/standing (decreases preload → worsens obstruction). Decreases with squatting/handgrip (increases preload/afterload → reduces obstruction). Systolic anterior motion (SAM) of anterior mitral leaflet."
+  },
+  {
+    "id": 448,
+    "chapter": 8,
+    "front": "What are the six causes of oxygen delivery failure?",
+    "back": "1) Low FiO2 (altitude), 2) Hypoventilation (high PaCO2), 3) V/Q mismatch, 4) Diffusion impairment, 5) R→L shunt, 6) Low cardiac output (reduced DO2 despite normal SpO2). Treat the underlying cause — oxygen supplementation does not fix shunts or low CO."
+  },
+  {
+    "id": 449,
+    "chapter": 9,
+    "front": "What is the GOLD 2025 treatment algorithm for COPD?",
+    "back": "Group A (low symptoms, low exacerbation risk): SABA/SAMA PRN. Group B (high symptoms, low risk): LABA+LAMA. Group E (high exacerbation risk): LABA+LAMA, add ICS if eosinophils ≥300. Reassess and escalate/de-escalate at each visit."
+  },
+  {
+    "id": 450,
+    "chapter": 10,
+    "front": "What is transudate vs. exudate pleural fluid glucose?",
+    "back": "Glucose is typically similar to serum in both. Very low glucose (<60 mg/dL): empyema, rheumatoid pleuritis (classically <30 mg/dL), malignancy, TB, hemothorax. Rheumatoid effusion has the lowest glucose of all effusions."
+  },
+  {
+    "id": 451,
+    "chapter": 11,
+    "front": "What is the REVEAL score for PAH?",
+    "back": "Registry to Evaluate Early and Long-term PAH Disease Management: multivariable risk score using clinical, hemodynamic, functional, and lab parameters. Used to estimate 1-year survival in PAH patients; guides treatment escalation. Score >7 = high risk."
+  },
+  {
+    "id": 452,
+    "chapter": 12,
+    "front": "What is the natural history of GERD without treatment?",
+    "back": "Chronic intermittent reflux symptoms in most. Progressive erosive esophagitis: grade A→D (LA classification). Barrett esophagus develops in ~10% of chronic GERD patients. Barrett → HGD → esophageal adenocarcinoma: low annual risk (0.5%/year in non-dysplastic Barrett)."
+  },
+  {
+    "id": 453,
+    "chapter": 13,
+    "front": "What is the role of fecal calprotectin in IBD?",
+    "back": "Fecal calprotectin is an inflammatory biomarker (neutrophil protein) — elevated in IBD (>250 μg/g), low in IBS (<50 μg/g). Distinguishes inflammatory (IBD) from functional (IBS) bowel disease non-invasively. Also used to monitor mucosal healing and predict relapse."
+  },
+  {
+    "id": 454,
+    "chapter": 14,
+    "front": "What is the alpha-fetoprotein (AFP) used for in hepatocellular carcinoma?",
+    "back": "AFP >400 ng/mL is highly suspicious for HCC but lacks sensitivity (elevated in only 60% of HCC). Used for screening (AFP + ultrasound every 6 months in cirrhosis patients) and monitoring treatment response. Not diagnostic alone — requires imaging."
+  },
+  {
+    "id": 455,
+    "chapter": 15,
+    "front": "What is a pancreatic pseudocyst?",
+    "back": "Collection of pancreatic fluid/juice in or around the pancreas without epithelial lining — develops 4+ weeks after acute pancreatitis. Small asymptomatic pseudocysts resolve spontaneously. Symptomatic/large/infected: endoscopic (cyst-gastrostomy) or surgical drainage."
+  },
+  {
+    "id": 456,
+    "chapter": 16,
+    "front": "What is the serum osmolal gap and its significance?",
+    "back": "Osmolal gap = Measured Osm − Calculated Osm. Calculated: 2(Na) + glucose/18 + BUN/2.8. Normal gap <10. Elevated osmolal gap with AGMA: methanol, ethylene glycol, isopropanol. Isopropanol (rubbing alcohol) does NOT cause metabolic acidosis — only elevated osmolal gap."
+  },
+  {
+    "id": 457,
+    "chapter": 17,
+    "front": "What is the urinalysis finding specific to glomerulonephritis?",
+    "back": "Red blood cell (RBC) casts — pathognomonic for glomerulonephritis. Formed when RBCs are trapped in Tamm-Horsfall protein matrix in renal tubules. Their presence mandates urgent nephrology workup. White cell casts: pyelonephritis or AIN. Granular (muddy brown) casts: ATN."
+  },
+  {
+    "id": 458,
+    "chapter": 18,
+    "front": "What is the renal diet restriction in advanced CKD?",
+    "back": "Protein: 0.6–0.8 g/kg/day (slows CKD progression). Phosphorus restriction + phosphate binders (with meals). Potassium restriction if hyperkalemia. Sodium <2g/day (for BP control, fluid retention). Adjust if on dialysis (more liberal protein intake: 1.2 g/kg/day on HD)."
+  },
+  {
+    "id": 459,
+    "chapter": 19,
+    "front": "What is the difference between overt and subclinical hypothyroidism?",
+    "back": "Overt hypothyroid: elevated TSH + low free T4, symptomatic. Subclinical hypothyroid: elevated TSH + NORMAL free T4, usually asymptomatic. Treat subclinical: if TSH >10, or pregnant, or symptomatic. Monitor TSH every 6–12 months if not treated."
+  },
+  {
+    "id": 460,
+    "chapter": 20,
+    "front": "What are the criteria to initiate insulin in T2DM?",
+    "back": "HbA1c >10–12%, glucose >300 mg/dL, symptomatic hyperglycemia (polyuria, polydipsia, weight loss), during pregnancy (T2DM or GDM failing diet), hospitalized with critical illness, oral agents contraindicated. Basal insulin preferred for initiation in most patients."
+  },
+  {
+    "id": 461,
+    "chapter": 21,
+    "front": "What is the cardiovascular risk reduction of smoking cessation?",
+    "back": "Smoking is the single most preventable cause of CVD. Risk begins to drop within 1 year of cessation. At 5–15 years: stroke risk approaches non-smoker. At 15 years: IHD risk approaches non-smoker. Cessation reduces all-cause mortality by 36% in patients with established CAD."
+  },
+  {
+    "id": 462,
+    "chapter": 22,
+    "front": "What is beta-thalassemia major and its management?",
+    "back": "Homozygous β-thalassemia (β0/β0): absent beta-globin chains → severe hemolytic anemia, requires transfusions every 3–4 weeks. Extramedullary hematopoiesis: hepatosplenomegaly, bone marrow expansion (thalassemic facies). Iron overload from transfusions → chelation (deferoxamine). Allogeneic BMT curative. Luspatercept reduces transfusion burden."
+  },
+  {
+    "id": 463,
+    "chapter": 23,
+    "front": "What is the difference between arterial and venous thrombosis risk factors?",
+    "back": "Arterial: atherosclerosis (plaque rupture), hypertension, DM, smoking, dyslipidemia, AF (cardioembolic). Venous (VTE): Virchow's triad — stasis (immobility, surgery), hypercoagulability (thrombophilia, malignancy, OCP), endothelial injury. Anticoagulants prevent VTE; antiplatelets prevent arterial events."
+  },
+  {
+    "id": 464,
+    "chapter": 24,
+    "front": "What is the mechanism of doxorubicin cardiotoxicity?",
+    "back": "Anthracycline cardiotoxicity: free radical generation via redox cycling + topoisomerase II inhibition in cardiomyocytes → cumulative dose-dependent cardiotoxicity. Risk increases with total lifetime dose >400 mg/m². Monitor LVEF at baseline and during treatment. Dexrazoxane (iron chelator) cardioprotective."
+  },
+  {
+    "id": 465,
+    "chapter": 25,
+    "front": "What is the difference between ischemic stroke and intracerebral hemorrhage on CT?",
+    "back": "Ischemic: hypodense (dark) area on CT — may be normal within first 6h. Hemorrhagic: hyperdense (bright white) blood on non-contrast CT — immediately visible. CT without contrast is the first test (distinguishes ischemic from hemorrhagic before any anticoagulant/thrombolytic given)."
+  },
+  {
+    "id": 466,
+    "chapter": 26,
+    "front": "What is the most common type of brain tumor in adults?",
+    "back": "Metastatic brain tumors (most common overall: lung, breast, melanoma, renal, colorectal). Primary brain tumors: glioblastoma multiforme (GBM) is the most common malignant primary brain tumor in adults. GBM: ring-enhancing lesion on MRI, butterfly distribution across corpus callosum, poor prognosis (median 15 months)."
+  },
+  {
+    "id": 467,
+    "chapter": 27,
+    "front": "What is the treatment for methicillin-sensitive S. aureus (MSSA) endocarditis?",
+    "back": "Anti-staphylococcal penicillin (nafcillin or oxacillin) 2g IV q4h × 6 weeks for native valve; 6 weeks + rifampin for prosthetic valve. Cefazolin is an acceptable alternative (less toxicity). Gentamicin was previously added but no longer routinely recommended (nephrotoxicity outweighs benefit in most cases)."
+  },
+  {
+    "id": 468,
+    "chapter": 28,
+    "front": "What is the CD4 threshold for starting ART and when to initiate?",
+    "back": "ART recommended regardless of CD4 count — START trial (2015) showed mortality benefit of starting ART at CD4 >500 vs. waiting until CD4 <350. Start as soon as patient ready. Immediate start (same day or within 7 days): reduces time to viral suppression, improves outcomes."
+  },
+  {
+    "id": 469,
+    "chapter": 29,
+    "front": "What is reactive arthritis (formerly Reiter syndrome)?",
+    "back": "Post-infectious arthritis (1–4 weeks after GI infection — Salmonella, Shigella, Campylobacter, Yersinia — or STI — Chlamydia trachomatis). Triad: arthritis, urethritis, conjunctivitis. 'Can't see, can't pee, can't climb a tree.' HLA-B27 associated. Treat: NSAIDs; antibiotics for active Chlamydia."
+  },
+  {
+    "id": 470,
+    "chapter": 30,
+    "front": "What is the difference between basal cell carcinoma (BCC) and squamous cell carcinoma (SCC)?",
+    "back": "BCC: most common skin cancer, pearly nodule with rolled borders and telangiectasias (face, sun-exposed). Rarely metastasizes. SCC: second most common, arises from keratinocytes — risk of metastasis (especially immunosuppressed, lips, ears, genitalia). Both: UV exposure is major risk. Treat: surgical excision; Mohs surgery for high-risk."
+  },
+  {
+    "id": 471,
+    "chapter": 31,
+    "front": "What is the Modified Early Warning Score (MEWS)?",
+    "back": "Early warning tool using HR, RR, SBP, temperature, AVPU (Alert-Voice-Pain-Unresponsive). Score ≥5: urgent medical review needed. Predecessor to NEWS2. Predicts in-hospital cardiac arrest, ICU transfer, and mortality. Automated real-time tracking improves detection of deteriorating patients."
+  },
+  {
+    "id": 472,
+    "chapter": 32,
+    "front": "What is the serum half-life (t½) and steady-state concentration?",
+    "back": "t½ = 0.693 × Vd / CL. Steady-state reached after 4–5 half-lives (>97% of final steady-state). Initial loading dose achieves target faster. Critically: if Vd or CL changes (renal/hepatic dysfunction), both t½ and steady-state change proportionally."
+  },
+  {
+    "id": 473,
+    "chapter": 1,
+    "front": "What is the post-test probability calculation using Bayes theorem?",
+    "back": "Post-test odds = Pre-test odds × Likelihood ratio. Convert: odds = probability / (1 - probability). Example: pre-test probability 30% → odds 0.43; LR+ of 10 → post-test odds 4.3 → post-test probability = 81%. Online calculators or Fagan nomograms simplify this."
+  },
+  {
+    "id": 474,
+    "chapter": 5,
+    "front": "What is the DAPA-HF trial finding?",
+    "back": "Dapagliflozin (SGLT2 inhibitor) in HFrEF patients (EF ≤40%) reduced CV death + worsening HF by 26% vs. placebo, regardless of diabetes status. Together with EMPEROR-Reduced (empagliflozin), established SGLT2 inhibitors as one of the 'four pillars' of HFrEF therapy."
+  },
+  {
+    "id": 475,
+    "chapter": 16,
+    "front": "What is the delta-delta ratio and what does it tell you?",
+    "back": "Delta-delta = (AG − 12) / (24 − HCO3). Used in anion-gap metabolic acidosis to detect a concurrent metabolic alkalosis or non-AG metabolic acidosis. >2: underlying metabolic alkalosis. <1: concurrent NAGMA (hyperchloremic acidosis). 1–2: pure AGMA."
+  },
+  {
+    "id": 476,
+    "chapter": 17,
+    "front": "What is the role of urinary eosinophils in AIN diagnosis?",
+    "back": "Urine eosinophils detected by Hansel stain — present in AIN but sensitivity is only 40–60%, specificity poor (also in atheroembolic disease, prostatitis). Useful when positive in appropriate clinical context but absent eosinophiluria does NOT rule out AIN. Kidney biopsy remains gold standard."
+  },
+  {
+    "id": 477,
+    "chapter": 19,
+    "front": "What is the mechanism of levothyroxine (T4) replacement?",
+    "back": "Exogenous T4 (levothyroxine) — peripherally converted to active T3 (liothyronine) by deiodinase enzymes. T3:T4 ratio approximately 1:4 at target tissues. Taken on empty stomach, 30–60 min before food (reduces absorption). Requires 6–8 weeks to reach steady-state TSH normalization."
+  },
+  {
+    "id": 478,
+    "chapter": 22,
+    "front": "What is microangiopathic hemolytic anemia (MAHA) and its causes?",
+    "back": "Mechanical fragmentation of RBCs: schistocytes (helmet cells) on smear, elevated LDH, low haptoglobin, elevated bilirubin, negative Coombs. Causes: TTP, HUS, DIC, HELLP syndrome, malignant hypertension, prosthetic heart valve. Distinguish TTP (ADAMTS13 deficient) from HUS (Shiga toxin or complement-mediated)."
+  },
+  {
+    "id": 479,
+    "chapter": 24,
+    "front": "What is the mechanism of resistance to imatinib in CML?",
+    "back": "BCR-ABL kinase domain mutations (T315I — 'gatekeeper' mutation — confers resistance to all first and second-generation TKIs except ponatinib and asciminib). Other mechanisms: BCR-ABL amplification, clonal evolution. Second-generation TKIs (dasatinib, nilotinib): overcome most resistance mutations except T315I."
+  },
+  {
+    "id": 480,
+    "chapter": 25,
+    "front": "What is the NIHSS score of 20–25 indicate for tPA eligibility?",
+    "back": "High NIHSS (>25) = very severe stroke. tPA is not contraindicated by high NIHSS, but relative contraindication discussed: risk of hemorrhagic transformation. However, potential for meaningful recovery exists. Discuss risk-benefit. Mechanical thrombectomy highly favored for large vessel occlusion regardless of NIHSS."
+  },
+  {
+    "id": 481,
+    "chapter": 26,
+    "front": "What is tardive dyskinesia and its mechanism?",
+    "back": "Involuntary repetitive movements (orofacial, choreoathetoid) from prolonged antipsychotic use → dopamine receptor supersensitivity after long-term blockade. Treatment: reduce/discontinue offending agent; VMAT2 inhibitors (valbenazine, deutetrabenazine) — FDA approved for TD."
+  },
+  {
+    "id": 482,
+    "chapter": 27,
+    "front": "What is the antibiotic coverage for aspiration pneumonia with anaerobic organisms?",
+    "back": "Amoxicillin-clavulanate (oral, community), clindamycin (alternative if beta-lactam allergic), piperacillin-tazobactam (hospitalized). Metronidazole alone NOT adequate for aspiration pneumonia (poor coverage of aerobic and microaerophilic oral flora). Cover both aerobes and anaerobes."
+  },
+  {
+    "id": 483,
+    "chapter": 28,
+    "front": "What is the most common cause of fever in HIV-positive patient with CD4 <50?",
+    "back": "Disseminated Mycobacterium avium complex (MAC) — fever, weight loss, night sweats, elevated ALP, hepatosplenomegaly, anemia. Diagnose: blood mycobacterial culture (gold standard). Treat: clarithromycin + ethambutol ± rifabutin. Prophylaxis: azithromycin weekly if CD4 <50."
+  },
+  {
+    "id": 484,
+    "chapter": 29,
+    "front": "What is the mechanism of tocilizumab in RA?",
+    "back": "Tocilizumab: IL-6 receptor antagonist — blocks IL-6 signaling (key proinflammatory cytokine in RA). Approved for moderate-severe RA after DMARD failure. Also used in cytokine release syndrome (CAR-T, COVID-19 cytokine storm). Monitor: liver enzymes, lipids, neutropenia."
+  },
+  {
+    "id": 485,
+    "chapter": 30,
+    "front": "What are the clinical features of systemic vasculitis in the skin?",
+    "back": "Palpable purpura (non-blanching, lower extremity) — leukocytoclastic vasculitis. IgA vasculitis (Henoch-Schönlein): purpura + arthritis + GI bleeding + glomerulonephritis; IgA immune deposits. ANCA vasculitis: MPA/GPA — ulcers, purpura, digital ischemia. Cryoglobulinemia: purpura + glomerulonephritis + hepatitis C association."
+  },
+  {
+    "id": 486,
+    "chapter": 31,
+    "front": "What is the APACHE II score?",
+    "back": "Acute Physiology and Chronic Health Evaluation II — 12 acute physiology variables + age + chronic health points. Score predicts ICU mortality; used for clinical research, quality benchmarking, resource allocation. Score >25 = high mortality risk. Not designed for individual prognosis but for ICU cohort comparison."
+  },
+  {
+    "id": 487,
+    "chapter": 32,
+    "front": "What is the mechanism of rifampin's drug interactions?",
+    "back": "Rifampin is the most potent CYP inducer (CYP3A4, 2C9, 2C19) and P-gp inducer. Dramatically reduces levels of: warfarin, oral contraceptives, antiretrovirals (PIs, NNRTIs), calcineurin inhibitors (transplant rejection risk), some antifungals, methadone, corticosteroids. Always review all concurrent medications before starting rifampin."
+  },
+  {
+    "id": 488,
+    "chapter": 32,
+    "front": "What is the significance of the therapeutic drug monitoring for immunosuppressants?",
+    "back": "Cyclosporine and tacrolimus: narrow therapeutic index, highly variable pharmacokinetics. Monitor trough levels (before dose). Tacrolimus target varies by organ and time post-transplant (typically 8–15 ng/mL early, 5–10 ng/mL maintenance). Toxicity: nephrotoxicity, neurotoxicity, hypertension, diabetes, calcineurin-inhibitor-induced FSGS."
+  },
+  {
+    "id": 489,
+    "chapter": 14,
+    "front": "What are the indications for TIPS in portal hypertension?",
+    "back": "1) Refractory ascites (diuretic-resistant or refractory), 2) Secondary prevention of variceal bleeding failing pharmacologic/endoscopic treatment, 3) Hepatic hydrothorax, 4) Budd-Chiari syndrome. Contraindications: hepatic encephalopathy, severe right heart failure, biliary obstruction, polycystic liver, severe coagulopathy."
+  },
+  {
+    "id": 490,
+    "chapter": 23,
+    "front": "What is the difference between provoked and unprovoked VTE for treatment duration?",
+    "back": "Provoked by transient factor (surgery, fracture, immobility): 3 months anticoagulation — low recurrence after stopping. Provoked by persistent factor (active cancer, antiphospholipid syndrome): indefinite therapy. Unprovoked first VTE: ≥3 months, consider indefinite if recurrence risk high (proximal DVT, PE) and low bleeding risk."
+  },
+  {
+    "id": 491,
+    "chapter": 22,
+    "front": "What is warm vs. cold AIHA?",
+    "back": "Warm AIHA: IgG antibodies optimally react at 37°C. Extravascular hemolysis. Causes: idiopathic, SLE, CLL, drugs. Treat: steroids, rituximab, splenectomy. Cold AIHA: IgM antibodies at <31°C → complement activation, intravascular hemolysis. Causes: Mycoplasma pneumoniae, EBV, lymphoma. Treat: keep warm, rituximab; steroids less effective."
+  },
+  {
+    "id": 492,
+    "chapter": 6,
+    "front": "What is the appropriate response to a narrow complex tachycardia unresponsive to adenosine?",
+    "back": "Tachycardia not terminated by adenosine (which blocks AV node) = likely atrial flutter or atrial tachycardia with AV node involvement, or junctional tachycardia. Proceed to: IV beta-blockers or diltiazem for rate control. Consider cardioversion if hemodynamically unstable."
+  },
+  {
+    "id": 493,
+    "chapter": 4,
+    "front": "What is a type 2 MI?",
+    "back": "Myocardial infarction due to supply-demand mismatch (not plaque rupture): severe anemia, tachycardia, hypotension, vasospasm, sepsis. Troponin elevated but coronary angiography normal or non-obstructive. Treat the underlying cause. More common than previously recognized — no stenting indicated."
+  },
+  {
+    "id": 494,
+    "chapter": 11,
+    "front": "What is the 6-minute walk distance threshold for lung transplant evaluation?",
+    "back": "<250 m on 6MWT suggests advanced disease warranting lung transplant evaluation in IPF, COPD, or PAH. Listing criteria vary by disease: IPF with FVC <80% or DLCO <40%, or >10% decline in 6 months; COPD with BODE index ≥7."
+  },
+  {
+    "id": 495,
+    "chapter": 20,
+    "front": "What is the insulin to carbohydrate ratio (ICR) and correction factor?",
+    "back": "ICR (1800 or 1700 rule): units of insulin per gram carbohydrates. Correction factor: 1800 / TDD (total daily dose) = mg/dL glucose drop per 1 unit rapid-acting insulin. Used for precision insulin dosing in T1DM and advanced T2DM. Individualized and adjusted based on CGM data."
+  },
+  {
+    "id": 496,
+    "chapter": 18,
+    "front": "What is the difference between peritoneal dialysis adequacy measures?",
+    "back": "PD adequacy: Kt/V urea ≥1.7/week (minimum). Weekly creatinine clearance ≥50 L/1.73m². Residual renal function (RRF) critically important and preserved longer in PD vs. HD. Monitor glucose absorption from dialysate — contributes to metabolic complications (obesity, hypertriglyceridemia, hyperglycemia)."
+  },
+  {
+    "id": 497,
+    "chapter": 15,
+    "front": "What is the Atlanta classification of acute pancreatitis severity?",
+    "back": "Mild: no organ failure, no local complications. Moderate: transient organ failure (<48h) or local complications. Severe: persistent organ failure (>48h). Organ failure: respiratory (PaO2/FiO2 <300), renal (Cr >1.9), cardiovascular (SBP <90 despite fluids). CT severity index predicts morbidity."
+  },
+  {
+    "id": 498,
+    "chapter": 13,
+    "front": "What is the SIBDQ (Short Inflammatory Bowel Disease Questionnaire)?",
+    "back": "10-item validated HRQoL questionnaire for IBD — assesses bowel symptoms, systemic symptoms, emotional, and social function. Score 10–70: higher = better quality of life. Used in clinical trials to measure patient-reported outcomes. Correlates with disease activity indices (Harvey-Bradshaw, Mayo score)."
+  },
+  {
+    "id": 499,
+    "chapter": 27,
+    "front": "What is the treatment for ESBL-producing gram-negative bacteremia?",
+    "back": "Carbapenem (meropenem, imipenem, ertapenem) is the drug of choice for ESBL-producing Enterobacteriaceae (E. coli, Klebsiella). Piperacillin-tazobactam unreliable despite in vitro susceptibility (MERINO trial showed inferior outcomes vs. meropenem). Ceftazidime-avibactam for carbapenem-resistant Enterobacteriaceae (CRE)."
+  },
+  {
+    "id": 500,
+    "chapter": 32,
+    "front": "What is the clinical significance of narrow therapeutic index (NTI) drugs?",
+    "back": "NTI drugs: small changes in dose or blood level cause significant toxicity or loss of efficacy. Examples: warfarin, digoxin, lithium, phenytoin, theophylline, aminoglycosides, vancomycin, cyclosporine, tacrolimus. Require TDM, conservative dose adjustments, heightened drug interaction vigilance."
+  }
+]
